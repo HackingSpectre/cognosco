@@ -2,14 +2,20 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { ArrowRight, Bank, Storefront } from "@phosphor-icons/react";
 import { startPack } from "@/app/actions";
+
+const SAMPLES = [
+  { id: "pharmacy" as const, title: "A pharmacy and shop", text: "Many branches. Sales, stock, payments, the bank, and staff." },
+  { id: "distributor" as const, title: "A distributor", text: "Many depots. Invoices, stock, and collections." },
+  { id: "clinics" as const, title: "A clinic group", text: "Many sites. Bills, supplies, and the front desk." },
+  { id: "payments" as const, title: "A payments business", text: "Transfers and mobile money, on the same steps." },
+];
 
 export function Welcome() {
   const router = useRouter();
   const [busy, setBusy] = useState(false);
 
-  async function open(pack: "pharmacy" | "payments") {
+  async function open(pack: (typeof SAMPLES)[number]["id"]) {
     setBusy(true);
     await startPack(pack);
     router.refresh();
@@ -17,28 +23,18 @@ export function Welcome() {
 
   return (
     <main className="welcome">
-      <section className="welcome-copy">
-        <div className="mark" style={{ marginBottom: 28 }}>C</div>
-        <p className="eyebrow" style={{ color: "#e2a53a" }}>Cognosco</p>
-        <h1>See the whole business.</h1>
-        <p className="lede">
-          A shop keeps sales in one file, stock in another, and the bank somewhere else. Cognosco reads those files, joins the same people and the same items, and shows where the money is going. You approve the next step. Nothing is replaced.
-        </p>
-      </section>
+      <p className="kicker">Cognosco</p>
+      <h1>See the whole business.</h1>
+      <p className="lede">
+        One platform for any organisation whose records are scattered. Open a sample and walk from the sources to the decision.
+      </p>
       <section className="welcome-side">
-        <button className="welcome-card" disabled={busy} onClick={() => open("pharmacy")}>
-          <Storefront size={28} weight="duotone" color="#1d4f91" />
-          <h3>Balogun Pharmacy and Stores</h3>
-          <p>12 branches. Sales, stock, card payments, the bank, and the staff list.</p>
-          <span className="btn" style={{ marginTop: 16 }}>Open the shop <ArrowRight weight="bold" /></span>
-        </button>
-        <button className="welcome-card" disabled={busy} onClick={() => open("payments")}>
-          <Bank size={28} weight="duotone" color="#1d4f91" />
-          <h3>Citygate Transfers</h3>
-          <p>The same steps, with bank and mobile money records.</p>
-          <span className="btn ghost" style={{ marginTop: 16 }}>Open the payments business</span>
-        </button>
-        <p className="hint">The records are fictional.</p>
+        {SAMPLES.map((sample) => (
+          <button className="welcome-card" key={sample.id} disabled={busy} onClick={() => open(sample.id)}>
+            <h3>{sample.title}</h3>
+            <p>{sample.text}</p>
+          </button>
+        ))}
       </section>
     </main>
   );

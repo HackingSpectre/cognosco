@@ -57,6 +57,7 @@ export function Workspace({ initial }: { initial: AppView }) {
   const [busy, setBusy] = useState(false);
   const [meanings, setMeanings] = useState<Record<string, Meaning>>(() => initialMeanings(initial));
   const [question, setQuestion] = useState(initial.questions[0] || "");
+  const [menu, setMenu] = useState(false);
   const locked = !data.columnsConfirmed || !data.joinsConfirmed;
 
   async function run(task: () => Promise<AppView>, next?: Step) {
@@ -73,13 +74,15 @@ export function Workspace({ initial }: { initial: AppView }) {
 
   return (
     <div className="shell">
-      <aside className="nav">
-        <Link className="brand-row" href="/" style={{ textDecoration: "none" }}>
-          <div className="mark">C</div>
-          <div>
-            <p className="brand">Cognosco</p>
-            <p className="brand-sub">{data.business}</p>
-          </div>
+      <header className="app-top">
+        <Link className="wordmark" href="/">Cognosco</Link>
+        <button className="btn small" type="button" onClick={() => setMenu((value) => !value)}>{menu ? "Close" : "Sections"}</button>
+      </header>
+      <aside className={menu ? "nav open" : "nav"}>
+        <div className="nav-card">
+        <Link className="brand-row" href="/">
+          <p className="brand">Cognosco</p>
+          <p className="brand-sub">{data.business}</p>
         </Link>
         {STEPS.map((item) => {
           const showGroup = item.group !== lastGroup;
@@ -88,14 +91,14 @@ export function Workspace({ initial }: { initial: AppView }) {
           return (
             <div key={item.id}>
               {showGroup && <p className="nav-label">{item.group}</p>}
-              <button className={`step ${step === item.id ? "on" : ""}`} disabled={!openSteps.has(item.id) || busy} onClick={() => setStep(item.id)} title={locked && !openSteps.has(item.id) ? "Confirm the columns and the people first" : item.label}>
+              <button className={`step ${step === item.id ? "on" : ""}`} disabled={!openSteps.has(item.id) || busy} onClick={() => { setStep(item.id); setMenu(false); }} title={locked && !openSteps.has(item.id) ? "Confirm the columns and the people first" : item.label}>
                 <span className="step-ico"><Icon size={16} weight="bold" /></span>
                 <span>{item.label}</span>
               </button>
             </div>
           );
         })}
-        <p className="nav-label">Other samples</p>
+        <p className="nav-label">Other organisations</p>
         {(
           [
             ["pharmacy", "Pharmacy and shop"],
@@ -106,10 +109,11 @@ export function Workspace({ initial }: { initial: AppView }) {
         )
           .filter(([id]) => id !== data.pack)
           .map(([id, label]) => (
-            <button key={id} className="step" disabled={busy} onClick={() => run(() => startPack(id), "files").then(() => router.refresh())}>
+            <button key={id} className="step" disabled={busy} onClick={() => { setMenu(false); run(() => startPack(id), "files").then(() => router.refresh()); }}>
               <span>{label}</span>
             </button>
           ))}
+        </div>
       </aside>
       <main className="main">
         {busy && <p className="busy-line">Working through the files.</p>}
@@ -179,8 +183,8 @@ function Files({ data, busy, onNext }: { data: AppView; busy: boolean; onNext: (
     <>
       <header className="page-head">
         <p className="eyebrow">Step 1. Bring in the files</p>
-        <h2>The records you already keep.</h2>
-        <p>{data.about} Cognosco has read {total.toLocaleString("en-GB")} rows. Each row still sits in the file it came from. Nothing is replaced.</p>
+        <h2>Every source, in one place.</h2>
+        <p>{data.about} Cognosco has read {total.toLocaleString("en-GB")} rows. Each row still sits in the file it came from. The organisation stays the authority.</p>
       </header>
       <div className="path">
         <article>
@@ -195,8 +199,8 @@ function Files({ data, busy, onNext }: { data: AppView; busy: boolean; onNext: (
         </article>
         <article>
           <span className="n">3</span>
-          <strong>See the picture</strong>
-          <p>The business, what needs a look, and the next step for you to approve.</p>
+          <strong>Know what to do</strong>
+          <p>One picture of the business, then a next step a person approves.</p>
         </article>
       </div>
       <div className="cards">
@@ -238,7 +242,7 @@ function Columns({
     <>
       <header className="page-head">
         <p className="eyebrow">Step 2. Name the columns</p>
-        <h2>Cognosco suggests. You confirm.</h2>
+        <h2>Agree what each column means.</h2>
         <p>Column titles in these files are short and uneven. Check the suggestion. Change any that are wrong. Nothing is joined until you say so.</p>
       </header>
       {data.columns.map((file) => (
@@ -309,7 +313,7 @@ function Joins({
         {joins.examples.map((example) => (
           <article className="file-card" key={example.title}>
             <span className="pill good">Joined</span>
-            <h3 style={{ fontFamily: "var(--serif)", fontSize: 28, marginTop: 12 }}>{example.title}</h3>
+            <h3 style={{ marginTop: 12 }}>{example.title}</h3>
             <p>{example.because}</p>
             {example.rows.map((row) => (
               <div className="source" key={row}>{row}</div>
@@ -385,22 +389,22 @@ function Business({ data, busy, onOpen }: { data: AppView; busy: boolean; onOpen
       <header className="page-head">
         <p className="eyebrow">The picture</p>
         <h2>{data.business}</h2>
-        <p>{business.branchList.length ? "Every total below can be opened back to the rows it came from. Click a branch." : "Every total below comes from the rows in the files."}</p>
+        <p>{business.branchList.length ? "Every total below can be opened back to the rows it came from. Open a site." : "Every total below comes from the rows in the files."}</p>
       </header>
       <div className="stats">
         <article className="stat">
-          <div className="hint">{data.pack === "pharmacy" ? "Sales in the files" : "Money moved"}</div>
-          <div className="metric">{data.pack === "pharmacy" ? business.sales : business.moved}</div>
+          <div className="hint">{data.pack === "payments" ? "Money moved" : "Taken in"}</div>
+          <div className="metric">{data.pack === "payments" ? business.moved : business.sales}</div>
         </article>
         <article className="stat">
-          <div className="hint">Real customers</div>
+          <div className="hint">People</div>
           <div className="metric">{business.customers}</div>
           <div className="hint">from {business.rawCustomers} rows that named a person</div>
         </article>
         <article className="stat">
-          <div className="hint">{data.pack === "pharmacy" ? "Branches" : "Accounts"}</div>
-          <div className="metric">{data.pack === "pharmacy" ? business.branchCount : business.accounts}</div>
-          <div className="hint">{data.pack === "pharmacy" ? `${business.products} items` : "People and accounts in one picture"}</div>
+          <div className="hint">{data.pack === "payments" ? "Accounts" : "Sites"}</div>
+          <div className="metric">{data.pack === "payments" ? business.accounts : business.branchCount}</div>
+          <div className="hint">{data.pack === "payments" ? "People and accounts in one picture" : `${business.products} items`}</div>
         </article>
       </div>
       {business.months.length > 1 && (
@@ -410,7 +414,7 @@ function Business({ data, busy, onOpen }: { data: AppView; busy: boolean; onOpen
         </section>
       )}
       {business.branchList.length > 0 && <section className="panel">
-        <h3>Branches</h3>
+        <h3>Sites</h3>
         {business.branchList.map((branch) => {
           const max = Math.max(...business.branchList.map((item) => money(item.sales)), 1);
           return (
@@ -475,7 +479,7 @@ function Attention({ data }: { data: AppView }) {
     <>
       <header className="page-head">
         <p className="eyebrow">What needs a look</p>
-        <h2>Plain findings, each with the rows behind it.</h2>
+        <h2>What to do, with the proof.</h2>
       </header>
       <div>
         {data.findings.map((finding, index) => (
@@ -518,18 +522,18 @@ function Network({ nodes, links }: { nodes: AppView["findings"][number]["nodes"]
         const from = point(link.from);
         const to = point(link.to);
         if (!from || !to) return null;
-        return <line key={index} x1={from.x} y1={from.y} x2={to.x} y2={to.y} stroke="#eaeaea" strokeWidth="1.5" />;
+        return <line key={index} x1={from.x} y1={from.y} x2={to.x} y2={to.y} stroke="#c6c6c6" strokeWidth="1.5" />;
       })}
       {center && (
         <g>
-          <rect x={cx - 70} y={cy - 18} width="140" height="36" rx="8" fill="#111" />
-          <text x={cx} y={cy + 5} textAnchor="middle" fill="#fff" fontSize="12">{short(center.label)}</text>
+          <rect x={cx - 70} y={cy - 18} width="140" height="36" rx="18" fill="#c8c8c8" />
+          <text x={cx} y={cy + 5} textAnchor="middle" fill="#000" fontSize="12">{short(center.label)}</text>
         </g>
       )}
       {placed.map((node) => (
         <g key={node.id}>
-          <rect x={node.x - 64} y={node.y - 16} width="128" height="32" rx="8" fill="#fff" stroke="#eaeaea" />
-          <text x={node.x} y={node.y + 4} textAnchor="middle" fill="#2f3437" fontSize="11">{short(node.label)}</text>
+          <rect x={node.x - 64} y={node.y - 16} width="128" height="32" rx="16" fill="#1a1a1a" stroke="#c8c8c8" />
+          <text x={node.x} y={node.y + 4} textAnchor="middle" fill="#fff" fontSize="11">{short(node.label)}</text>
         </g>
       ))}
     </svg>
@@ -557,7 +561,7 @@ function Ask({
     <>
       <header className="page-head">
         <p className="eyebrow">Ask</p>
-        <h2>Ask in ordinary words.</h2>
+        <h2>Ask about this business.</h2>
         <p>The answer points at the rows it used. If Cognosco cannot see it in the files, it says so.</p>
       </header>
       <form
@@ -613,8 +617,8 @@ function Decisions({
     <>
       <header className="page-head">
         <p className="eyebrow">Decisions</p>
-        <h2>A next step counts only when a person approves it.</h2>
-        <p>Cognosco does not post anything to the till. It keeps the decision, in order, and it can tell if an earlier line is altered.</p>
+        <h2>A decision counts when a person approves it.</h2>
+        <p>Approval is kept here. Their own software changes only when the step is delivered. If an earlier line is altered, the record shows it.</p>
       </header>
       <div>
         {data.waiting.map((item) => (
@@ -656,7 +660,7 @@ function Decisions({
           <button className="btn ghost small" disabled={busy} onClick={onRepair}>Restore the record</button>
         </div>
       </section>
-      {data.pack === "pharmacy" && (
+      {data.pack !== "payments" && (
         <section className="panel">
           <h3>A changed figure</h3>
           <p>Bring the files in, then change one shelf count. Cognosco keeps the original and shows the difference.</p>
@@ -676,7 +680,7 @@ function Monday({ data }: { data: AppView }) {
     <>
       <header className="page-head">
         <p className="eyebrow">Monday note</p>
-        <h2>What the owner would read on Monday.</h2>
+        <h2>The week, on one page.</h2>
       </header>
       <article className="panel">
         {data.monday.length === 0 && <p>Build the picture first.</p>}
@@ -693,7 +697,7 @@ function Results({ data }: { data: AppView }) {
     <>
       <header className="page-head">
         <p className="eyebrow">What we caught</p>
-        <h2>The problems were placed in the files beforehand.</h2>
+        <h2>What this sample was built to reveal.</h2>
         <p>{data.resultsSummary || "Build the picture to see how many of them Cognosco found."}</p>
       </header>
       <div>

@@ -1,29 +1,32 @@
 import type { Metadata } from "next";
-import { JetBrains_Mono, Newsreader, Outfit } from "next/font/google";
+import { Barlow_Condensed, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 
-const sans = Outfit({ subsets: ["latin"], variable: "--font-sans" });
-const serif = Newsreader({ subsets: ["latin"], variable: "--font-serif" });
-const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono" });
+const display = Barlow_Condensed({
+  subsets: ["latin"],
+  weight: "700",
+  variable: "--font-display",
+});
+const sans = Inter({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-sans",
+});
+const mono = JetBrains_Mono({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-mono",
+});
 
 export const metadata: Metadata = {
   title: "Cognosco",
-  description: "See the whole business, from the files you already keep.",
+  description: "Turn fragmented organizational data into actionable intelligence.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body className={`${sans.variable} ${serif.variable} ${mono.variable}`} style={{ fontFamily: "var(--font-sans), Outfit, sans-serif" }}>
-        <style>{`
-          :root {
-            --sans: var(--font-sans), "Outfit", "Helvetica Neue", sans-serif;
-            --serif: var(--font-serif), "Newsreader", serif;
-            --mono: var(--font-mono), "JetBrains Mono", monospace;
-          }
-        `}</style>
-        {children}
-      </body>
+      <body className={`${display.variable} ${sans.variable} ${mono.variable}`}>{children}</body>
     </html>
   );
 }
