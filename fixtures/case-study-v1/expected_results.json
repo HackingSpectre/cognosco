@@ -1,0 +1,1037 @@
+{
+  "dataset_id": "EQUINOX-SYNTHETIC-V1",
+  "synthetic": true,
+  "source_counts": {
+    "registry": 155,
+    "laboratory": 80,
+    "pharmacy": 48,
+    "finance": 229
+  },
+  "patients_registry_rows": 75,
+  "encounters": 80,
+  "lab_orders": 80,
+  "dispenses": 48,
+  "invoice_lines_raw": 101,
+  "invoice_lines_unique": 100,
+  "invoices": 64,
+  "payments": 64,
+  "finance": {
+    "by_service_type": {
+      "LAB": {
+        "completed": 72,
+        "eligible": 68,
+        "exempt_or_deferred": 4,
+        "other_excluded": 0,
+        "missing_invoice_count": 6,
+        "missing_invoice_amount_ngn": 58000,
+        "underbilled_count": 3,
+        "underbilled_difference_ngn": 3000,
+        "overbilled_count": 1,
+        "overbilled_difference_ngn": 1500,
+        "matched_count": 58
+      },
+      "PHARMACY": {
+        "completed": 44,
+        "eligible": 40,
+        "exempt_or_deferred": 4,
+        "other_excluded": 0,
+        "missing_invoice_count": 4,
+        "missing_invoice_amount_ngn": 35000,
+        "underbilled_count": 2,
+        "underbilled_difference_ngn": 1000,
+        "overbilled_count": 1,
+        "overbilled_difference_ngn": 1000,
+        "matched_count": 33
+      }
+    },
+    "total": {
+      "completed": 116,
+      "eligible": 108,
+      "exempt_or_deferred": 8,
+      "other_excluded": 0,
+      "missing_invoice_count": 10,
+      "missing_invoice_amount_ngn": 93000,
+      "underbilled_count": 5,
+      "underbilled_difference_ngn": 4000,
+      "overbilled_count": 2,
+      "overbilled_difference_ngn": 2500,
+      "matched_count": 91,
+      "positive_unreconciled_amount_ngn": 97000
+    },
+    "duplicate_export_rows": 1,
+    "orphan_invoice_lines": 1
+  },
+  "operations": {
+    "lab_turnaround": {
+      "records_evaluated": 72,
+      "valid_durations": 70,
+      "delayed_count": 18,
+      "invalid_or_missing": 2,
+      "target_minutes": 120,
+      "delayed_pct": 25.71,
+      "delayed_ids": [
+        "LAB-0001",
+        "LAB-0002",
+        "LAB-0003",
+        "LAB-0004",
+        "LAB-0005",
+        "LAB-0006",
+        "LAB-0007",
+        "LAB-0008",
+        "LAB-0009",
+        "LAB-0010",
+        "LAB-0011",
+        "LAB-0012",
+        "LAB-0013",
+        "LAB-0014",
+        "LAB-0015",
+        "LAB-0016",
+        "LAB-0017",
+        "LAB-0018"
+      ],
+      "excluded_ids": [
+        "LAB-0071",
+        "LAB-0072"
+      ]
+    },
+    "outpatient_wait": {
+      "records_evaluated": 80,
+      "valid_durations": 78,
+      "delayed_count": 16,
+      "invalid_or_missing": 2,
+      "target_minutes": 60,
+      "delayed_pct": 20.51,
+      "delayed_ids": [
+        "ENC-0001",
+        "ENC-0002",
+        "ENC-0003",
+        "ENC-0004",
+        "ENC-0005",
+        "ENC-0006",
+        "ENC-0007",
+        "ENC-0008",
+        "ENC-0009",
+        "ENC-0010",
+        "ENC-0011",
+        "ENC-0012",
+        "ENC-0013",
+        "ENC-0014",
+        "ENC-0015",
+        "ENC-0016"
+      ],
+      "excluded_ids": [
+        "ENC-0079",
+        "ENC-0080"
+      ]
+    }
+  },
+  "data_quality": {
+    "by_kind": {
+      "missing_registration_site": 2,
+      "potential_duplicate_patient": 3,
+      "invalid_lab_timestamp": 2,
+      "invalid_encounter_timestamp": 2,
+      "unmatched_service_encounter": 1,
+      "unmatched_invoice_service": 1,
+      "duplicate_invoice_export_row": 1
+    },
+    "finding_count": 12
+  },
+  "findings": [
+    {
+      "finding_id": "F-001",
+      "kind": "missing_registration_site",
+      "category": "data_quality",
+      "source_ids": [
+        "PAT-0023"
+      ],
+      "reason": "Registration site missing.",
+      "suggested_next_step": "Verify source registry.",
+      "status": "OPEN"
+    },
+    {
+      "finding_id": "F-002",
+      "kind": "missing_registration_site",
+      "category": "data_quality",
+      "source_ids": [
+        "PAT-0042"
+      ],
+      "reason": "Registration site missing.",
+      "suggested_next_step": "Verify source registry.",
+      "status": "OPEN"
+    },
+    {
+      "finding_id": "F-003",
+      "kind": "potential_duplicate_patient",
+      "category": "data_quality",
+      "source_ids": [
+        "PAT-0003",
+        "PAT-0073"
+      ],
+      "reason": "Shared fictitious identity token DEMO-IDENTITY-0003; distinct source patient IDs.",
+      "suggested_next_step": "Review identity evidence; do not merge automatically.",
+      "status": "OPEN"
+    },
+    {
+      "finding_id": "F-004",
+      "kind": "potential_duplicate_patient",
+      "category": "data_quality",
+      "source_ids": [
+        "PAT-0019",
+        "PAT-0074"
+      ],
+      "reason": "Shared fictitious identity token DEMO-IDENTITY-0019; distinct source patient IDs.",
+      "suggested_next_step": "Review identity evidence; do not merge automatically.",
+      "status": "OPEN"
+    },
+    {
+      "finding_id": "F-005",
+      "kind": "potential_duplicate_patient",
+      "category": "data_quality",
+      "source_ids": [
+        "PAT-0054",
+        "PAT-0075"
+      ],
+      "reason": "Shared fictitious identity token DEMO-IDENTITY-0054; distinct source patient IDs.",
+      "suggested_next_step": "Review identity evidence; do not merge automatically.",
+      "status": "OPEN"
+    },
+    {
+      "finding_id": "F-006",
+      "kind": "lab_turnaround_delay",
+      "category": "operations",
+      "source_ids": [
+        "LAB-0001"
+      ],
+      "reason": "160 minutes exceeds fictional 120-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 160,
+      "target_minutes": 120
+    },
+    {
+      "finding_id": "F-007",
+      "kind": "lab_turnaround_delay",
+      "category": "operations",
+      "source_ids": [
+        "LAB-0002"
+      ],
+      "reason": "175 minutes exceeds fictional 120-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 175,
+      "target_minutes": 120
+    },
+    {
+      "finding_id": "F-008",
+      "kind": "lab_turnaround_delay",
+      "category": "operations",
+      "source_ids": [
+        "LAB-0003"
+      ],
+      "reason": "190 minutes exceeds fictional 120-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 190,
+      "target_minutes": 120
+    },
+    {
+      "finding_id": "F-009",
+      "kind": "lab_turnaround_delay",
+      "category": "operations",
+      "source_ids": [
+        "LAB-0004"
+      ],
+      "reason": "205 minutes exceeds fictional 120-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 205,
+      "target_minutes": 120
+    },
+    {
+      "finding_id": "F-010",
+      "kind": "lab_turnaround_delay",
+      "category": "operations",
+      "source_ids": [
+        "LAB-0005"
+      ],
+      "reason": "145 minutes exceeds fictional 120-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 145,
+      "target_minutes": 120
+    },
+    {
+      "finding_id": "F-011",
+      "kind": "lab_turnaround_delay",
+      "category": "operations",
+      "source_ids": [
+        "LAB-0006"
+      ],
+      "reason": "160 minutes exceeds fictional 120-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 160,
+      "target_minutes": 120
+    },
+    {
+      "finding_id": "F-012",
+      "kind": "lab_turnaround_delay",
+      "category": "operations",
+      "source_ids": [
+        "LAB-0007"
+      ],
+      "reason": "175 minutes exceeds fictional 120-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 175,
+      "target_minutes": 120
+    },
+    {
+      "finding_id": "F-013",
+      "kind": "lab_turnaround_delay",
+      "category": "operations",
+      "source_ids": [
+        "LAB-0008"
+      ],
+      "reason": "190 minutes exceeds fictional 120-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 190,
+      "target_minutes": 120
+    },
+    {
+      "finding_id": "F-014",
+      "kind": "lab_turnaround_delay",
+      "category": "operations",
+      "source_ids": [
+        "LAB-0009"
+      ],
+      "reason": "205 minutes exceeds fictional 120-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 205,
+      "target_minutes": 120
+    },
+    {
+      "finding_id": "F-015",
+      "kind": "lab_turnaround_delay",
+      "category": "operations",
+      "source_ids": [
+        "LAB-0010"
+      ],
+      "reason": "145 minutes exceeds fictional 120-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 145,
+      "target_minutes": 120
+    },
+    {
+      "finding_id": "F-016",
+      "kind": "lab_turnaround_delay",
+      "category": "operations",
+      "source_ids": [
+        "LAB-0011"
+      ],
+      "reason": "160 minutes exceeds fictional 120-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 160,
+      "target_minutes": 120
+    },
+    {
+      "finding_id": "F-017",
+      "kind": "lab_turnaround_delay",
+      "category": "operations",
+      "source_ids": [
+        "LAB-0012"
+      ],
+      "reason": "175 minutes exceeds fictional 120-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 175,
+      "target_minutes": 120
+    },
+    {
+      "finding_id": "F-018",
+      "kind": "lab_turnaround_delay",
+      "category": "operations",
+      "source_ids": [
+        "LAB-0013"
+      ],
+      "reason": "190 minutes exceeds fictional 120-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 190,
+      "target_minutes": 120
+    },
+    {
+      "finding_id": "F-019",
+      "kind": "lab_turnaround_delay",
+      "category": "operations",
+      "source_ids": [
+        "LAB-0014"
+      ],
+      "reason": "205 minutes exceeds fictional 120-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 205,
+      "target_minutes": 120
+    },
+    {
+      "finding_id": "F-020",
+      "kind": "lab_turnaround_delay",
+      "category": "operations",
+      "source_ids": [
+        "LAB-0015"
+      ],
+      "reason": "145 minutes exceeds fictional 120-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 145,
+      "target_minutes": 120
+    },
+    {
+      "finding_id": "F-021",
+      "kind": "lab_turnaround_delay",
+      "category": "operations",
+      "source_ids": [
+        "LAB-0016"
+      ],
+      "reason": "160 minutes exceeds fictional 120-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 160,
+      "target_minutes": 120
+    },
+    {
+      "finding_id": "F-022",
+      "kind": "lab_turnaround_delay",
+      "category": "operations",
+      "source_ids": [
+        "LAB-0017"
+      ],
+      "reason": "175 minutes exceeds fictional 120-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 175,
+      "target_minutes": 120
+    },
+    {
+      "finding_id": "F-023",
+      "kind": "lab_turnaround_delay",
+      "category": "operations",
+      "source_ids": [
+        "LAB-0018"
+      ],
+      "reason": "190 minutes exceeds fictional 120-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 190,
+      "target_minutes": 120
+    },
+    {
+      "finding_id": "F-024",
+      "kind": "invalid_lab_timestamp",
+      "category": "data_quality",
+      "source_ids": [
+        "LAB-0071"
+      ],
+      "reason": "collected_at / result_released_at missing or invalid.",
+      "suggested_next_step": "Verify original timestamps; exclude from duration metric.",
+      "status": "OPEN"
+    },
+    {
+      "finding_id": "F-025",
+      "kind": "invalid_lab_timestamp",
+      "category": "data_quality",
+      "source_ids": [
+        "LAB-0072"
+      ],
+      "reason": "collected_at / result_released_at missing or invalid.",
+      "suggested_next_step": "Verify original timestamps; exclude from duration metric.",
+      "status": "OPEN"
+    },
+    {
+      "finding_id": "F-026",
+      "kind": "outpatient_wait_delay",
+      "category": "operations",
+      "source_ids": [
+        "ENC-0001"
+      ],
+      "reason": "85 minutes exceeds fictional 60-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 85,
+      "target_minutes": 60
+    },
+    {
+      "finding_id": "F-027",
+      "kind": "outpatient_wait_delay",
+      "category": "operations",
+      "source_ids": [
+        "ENC-0002"
+      ],
+      "reason": "95 minutes exceeds fictional 60-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 95,
+      "target_minutes": 60
+    },
+    {
+      "finding_id": "F-028",
+      "kind": "outpatient_wait_delay",
+      "category": "operations",
+      "source_ids": [
+        "ENC-0003"
+      ],
+      "reason": "105 minutes exceeds fictional 60-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 105,
+      "target_minutes": 60
+    },
+    {
+      "finding_id": "F-029",
+      "kind": "outpatient_wait_delay",
+      "category": "operations",
+      "source_ids": [
+        "ENC-0004"
+      ],
+      "reason": "115 minutes exceeds fictional 60-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 115,
+      "target_minutes": 60
+    },
+    {
+      "finding_id": "F-030",
+      "kind": "outpatient_wait_delay",
+      "category": "operations",
+      "source_ids": [
+        "ENC-0005"
+      ],
+      "reason": "75 minutes exceeds fictional 60-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 75,
+      "target_minutes": 60
+    },
+    {
+      "finding_id": "F-031",
+      "kind": "outpatient_wait_delay",
+      "category": "operations",
+      "source_ids": [
+        "ENC-0006"
+      ],
+      "reason": "85 minutes exceeds fictional 60-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 85,
+      "target_minutes": 60
+    },
+    {
+      "finding_id": "F-032",
+      "kind": "outpatient_wait_delay",
+      "category": "operations",
+      "source_ids": [
+        "ENC-0007"
+      ],
+      "reason": "95 minutes exceeds fictional 60-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 95,
+      "target_minutes": 60
+    },
+    {
+      "finding_id": "F-033",
+      "kind": "outpatient_wait_delay",
+      "category": "operations",
+      "source_ids": [
+        "ENC-0008"
+      ],
+      "reason": "105 minutes exceeds fictional 60-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 105,
+      "target_minutes": 60
+    },
+    {
+      "finding_id": "F-034",
+      "kind": "outpatient_wait_delay",
+      "category": "operations",
+      "source_ids": [
+        "ENC-0009"
+      ],
+      "reason": "115 minutes exceeds fictional 60-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 115,
+      "target_minutes": 60
+    },
+    {
+      "finding_id": "F-035",
+      "kind": "outpatient_wait_delay",
+      "category": "operations",
+      "source_ids": [
+        "ENC-0010"
+      ],
+      "reason": "75 minutes exceeds fictional 60-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 75,
+      "target_minutes": 60
+    },
+    {
+      "finding_id": "F-036",
+      "kind": "outpatient_wait_delay",
+      "category": "operations",
+      "source_ids": [
+        "ENC-0011"
+      ],
+      "reason": "85 minutes exceeds fictional 60-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 85,
+      "target_minutes": 60
+    },
+    {
+      "finding_id": "F-037",
+      "kind": "outpatient_wait_delay",
+      "category": "operations",
+      "source_ids": [
+        "ENC-0012"
+      ],
+      "reason": "95 minutes exceeds fictional 60-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 95,
+      "target_minutes": 60
+    },
+    {
+      "finding_id": "F-038",
+      "kind": "outpatient_wait_delay",
+      "category": "operations",
+      "source_ids": [
+        "ENC-0013"
+      ],
+      "reason": "105 minutes exceeds fictional 60-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 105,
+      "target_minutes": 60
+    },
+    {
+      "finding_id": "F-039",
+      "kind": "outpatient_wait_delay",
+      "category": "operations",
+      "source_ids": [
+        "ENC-0014"
+      ],
+      "reason": "115 minutes exceeds fictional 60-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 115,
+      "target_minutes": 60
+    },
+    {
+      "finding_id": "F-040",
+      "kind": "outpatient_wait_delay",
+      "category": "operations",
+      "source_ids": [
+        "ENC-0015"
+      ],
+      "reason": "75 minutes exceeds fictional 60-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 75,
+      "target_minutes": 60
+    },
+    {
+      "finding_id": "F-041",
+      "kind": "outpatient_wait_delay",
+      "category": "operations",
+      "source_ids": [
+        "ENC-0016"
+      ],
+      "reason": "85 minutes exceeds fictional 60-minute target.",
+      "suggested_next_step": "Review queue, staffing and handoff timestamps; investigate the cause.",
+      "status": "OPEN",
+      "duration_minutes": 85,
+      "target_minutes": 60
+    },
+    {
+      "finding_id": "F-042",
+      "kind": "invalid_encounter_timestamp",
+      "category": "data_quality",
+      "source_ids": [
+        "ENC-0079"
+      ],
+      "reason": "arrival_at / service_started_at missing or invalid.",
+      "suggested_next_step": "Verify original timestamps; exclude from duration metric.",
+      "status": "OPEN"
+    },
+    {
+      "finding_id": "F-043",
+      "kind": "invalid_encounter_timestamp",
+      "category": "data_quality",
+      "source_ids": [
+        "ENC-0080"
+      ],
+      "reason": "arrival_at / service_started_at missing or invalid.",
+      "suggested_next_step": "Verify original timestamps; exclude from duration metric.",
+      "status": "OPEN"
+    },
+    {
+      "finding_id": "F-044",
+      "kind": "unmatched_service_encounter",
+      "category": "data_quality",
+      "source_ids": [
+        "LAB-0077",
+        "ENC-UNMATCHED-DEMO"
+      ],
+      "reason": "Encounter reference does not resolve.",
+      "suggested_next_step": "Verify source key.",
+      "status": "OPEN"
+    },
+    {
+      "finding_id": "F-045",
+      "kind": "unmatched_invoice_service",
+      "category": "data_quality",
+      "source_ids": [
+        "LINE-0100",
+        "INV-0065",
+        "LAB-UNMATCHED-DEMO"
+      ],
+      "reason": "No matching lab order or dispense; excluded from reconciliation amount.",
+      "suggested_next_step": "Investigate unknown service reference.",
+      "status": "OPEN",
+      "posted_amount_ngn": 4500
+    },
+    {
+      "finding_id": "F-046",
+      "kind": "duplicate_invoice_export_row",
+      "category": "data_quality",
+      "source_ids": [
+        "LINE-0001",
+        "INV-0001"
+      ],
+      "reason": "Exact repeated export row; counted only once.",
+      "suggested_next_step": "Verify source export; preserve raw rows.",
+      "status": "OPEN"
+    },
+    {
+      "finding_id": "F-047",
+      "kind": "missing_invoice",
+      "category": "finance",
+      "source_ids": [
+        "LAB-0011",
+        "ENC-0011"
+      ],
+      "reason": "Completed eligible service has no matching posted charge after the fictional grace period.",
+      "suggested_next_step": "Verify charge, policy and external billing records before any correction.",
+      "status": "OPEN",
+      "expected_ngn": 9500,
+      "posted_ngn": 0,
+      "signed_difference_ngn": 9500,
+      "service_type": "LAB",
+      "service_id": "LAB-0011",
+      "encounter_id": "ENC-0011"
+    },
+    {
+      "finding_id": "F-048",
+      "kind": "missing_invoice",
+      "category": "finance",
+      "source_ids": [
+        "LAB-0012",
+        "ENC-0012"
+      ],
+      "reason": "Completed eligible service has no matching posted charge after the fictional grace period.",
+      "suggested_next_step": "Verify charge, policy and external billing records before any correction.",
+      "status": "OPEN",
+      "expected_ngn": 12500,
+      "posted_ngn": 0,
+      "signed_difference_ngn": 12500,
+      "service_type": "LAB",
+      "service_id": "LAB-0012",
+      "encounter_id": "ENC-0012"
+    },
+    {
+      "finding_id": "F-049",
+      "kind": "missing_invoice",
+      "category": "finance",
+      "source_ids": [
+        "LAB-0013",
+        "ENC-0013"
+      ],
+      "reason": "Completed eligible service has no matching posted charge after the fictional grace period.",
+      "suggested_next_step": "Verify charge, policy and external billing records before any correction.",
+      "status": "OPEN",
+      "expected_ngn": 7000,
+      "posted_ngn": 0,
+      "signed_difference_ngn": 7000,
+      "service_type": "LAB",
+      "service_id": "LAB-0013",
+      "encounter_id": "ENC-0013"
+    },
+    {
+      "finding_id": "F-050",
+      "kind": "missing_invoice",
+      "category": "finance",
+      "source_ids": [
+        "LAB-0014",
+        "ENC-0014"
+      ],
+      "reason": "Completed eligible service has no matching posted charge after the fictional grace period.",
+      "suggested_next_step": "Verify charge, policy and external billing records before any correction.",
+      "status": "OPEN",
+      "expected_ngn": 9500,
+      "posted_ngn": 0,
+      "signed_difference_ngn": 9500,
+      "service_type": "LAB",
+      "service_id": "LAB-0014",
+      "encounter_id": "ENC-0014"
+    },
+    {
+      "finding_id": "F-051",
+      "kind": "missing_invoice",
+      "category": "finance",
+      "source_ids": [
+        "LAB-0015",
+        "ENC-0015"
+      ],
+      "reason": "Completed eligible service has no matching posted charge after the fictional grace period.",
+      "suggested_next_step": "Verify charge, policy and external billing records before any correction.",
+      "status": "OPEN",
+      "expected_ngn": 12500,
+      "posted_ngn": 0,
+      "signed_difference_ngn": 12500,
+      "service_type": "LAB",
+      "service_id": "LAB-0015",
+      "encounter_id": "ENC-0015"
+    },
+    {
+      "finding_id": "F-052",
+      "kind": "missing_invoice",
+      "category": "finance",
+      "source_ids": [
+        "LAB-0016",
+        "ENC-0016"
+      ],
+      "reason": "Completed eligible service has no matching posted charge after the fictional grace period.",
+      "suggested_next_step": "Verify charge, policy and external billing records before any correction.",
+      "status": "OPEN",
+      "expected_ngn": 7000,
+      "posted_ngn": 0,
+      "signed_difference_ngn": 7000,
+      "service_type": "LAB",
+      "service_id": "LAB-0016",
+      "encounter_id": "ENC-0016"
+    },
+    {
+      "finding_id": "F-053",
+      "kind": "underbilled_service",
+      "category": "finance",
+      "source_ids": [
+        "LAB-0017",
+        "ENC-0017",
+        "LINE-0007"
+      ],
+      "reason": "Posted amounts below fictional expected tariff.",
+      "suggested_next_step": "Verify tariff, discounts and billing policy.",
+      "status": "OPEN",
+      "expected_ngn": 9500,
+      "posted_ngn": 8500,
+      "signed_difference_ngn": 1000,
+      "service_type": "LAB",
+      "service_id": "LAB-0017",
+      "encounter_id": "ENC-0017"
+    },
+    {
+      "finding_id": "F-054",
+      "kind": "underbilled_service",
+      "category": "finance",
+      "source_ids": [
+        "LAB-0018",
+        "ENC-0018",
+        "LINE-0008"
+      ],
+      "reason": "Posted amounts below fictional expected tariff.",
+      "suggested_next_step": "Verify tariff, discounts and billing policy.",
+      "status": "OPEN",
+      "expected_ngn": 12500,
+      "posted_ngn": 11500,
+      "signed_difference_ngn": 1000,
+      "service_type": "LAB",
+      "service_id": "LAB-0018",
+      "encounter_id": "ENC-0018"
+    },
+    {
+      "finding_id": "F-055",
+      "kind": "underbilled_service",
+      "category": "finance",
+      "source_ids": [
+        "LAB-0019",
+        "ENC-0019",
+        "LINE-0009"
+      ],
+      "reason": "Posted amounts below fictional expected tariff.",
+      "suggested_next_step": "Verify tariff, discounts and billing policy.",
+      "status": "OPEN",
+      "expected_ngn": 7000,
+      "posted_ngn": 6000,
+      "signed_difference_ngn": 1000,
+      "service_type": "LAB",
+      "service_id": "LAB-0019",
+      "encounter_id": "ENC-0019"
+    },
+    {
+      "finding_id": "F-056",
+      "kind": "overbilled_service",
+      "category": "finance",
+      "source_ids": [
+        "LAB-0020",
+        "ENC-0020",
+        "LINE-0010"
+      ],
+      "reason": "Posted amounts above fictional expected tariff.",
+      "suggested_next_step": "Review charge and authorization; do not offset against other patients.",
+      "status": "OPEN",
+      "expected_ngn": 9500,
+      "posted_ngn": 11000,
+      "signed_difference_ngn": -1500,
+      "service_type": "LAB",
+      "service_id": "LAB-0020",
+      "encounter_id": "ENC-0020"
+    },
+    {
+      "finding_id": "F-057",
+      "kind": "missing_invoice",
+      "category": "finance",
+      "source_ids": [
+        "DSP-0011",
+        "ENC-0011"
+      ],
+      "reason": "Completed eligible service has no matching posted charge after the fictional grace period.",
+      "suggested_next_step": "Verify charge, policy and external billing records before any correction.",
+      "status": "OPEN",
+      "expected_ngn": 12000,
+      "posted_ngn": 0,
+      "signed_difference_ngn": 12000,
+      "service_type": "PHARMACY",
+      "service_id": "DSP-0011",
+      "encounter_id": "ENC-0011"
+    },
+    {
+      "finding_id": "F-058",
+      "kind": "missing_invoice",
+      "category": "finance",
+      "source_ids": [
+        "DSP-0012",
+        "ENC-0012"
+      ],
+      "reason": "Completed eligible service has no matching posted charge after the fictional grace period.",
+      "suggested_next_step": "Verify charge, policy and external billing records before any correction.",
+      "status": "OPEN",
+      "expected_ngn": 6000,
+      "posted_ngn": 0,
+      "signed_difference_ngn": 6000,
+      "service_type": "PHARMACY",
+      "service_id": "DSP-0012",
+      "encounter_id": "ENC-0012"
+    },
+    {
+      "finding_id": "F-059",
+      "kind": "missing_invoice",
+      "category": "finance",
+      "source_ids": [
+        "DSP-0013",
+        "ENC-0013"
+      ],
+      "reason": "Completed eligible service has no matching posted charge after the fictional grace period.",
+      "suggested_next_step": "Verify charge, policy and external billing records before any correction.",
+      "status": "OPEN",
+      "expected_ngn": 5000,
+      "posted_ngn": 0,
+      "signed_difference_ngn": 5000,
+      "service_type": "PHARMACY",
+      "service_id": "DSP-0013",
+      "encounter_id": "ENC-0013"
+    },
+    {
+      "finding_id": "F-060",
+      "kind": "missing_invoice",
+      "category": "finance",
+      "source_ids": [
+        "DSP-0014",
+        "ENC-0014"
+      ],
+      "reason": "Completed eligible service has no matching posted charge after the fictional grace period.",
+      "suggested_next_step": "Verify charge, policy and external billing records before any correction.",
+      "status": "OPEN",
+      "expected_ngn": 12000,
+      "posted_ngn": 0,
+      "signed_difference_ngn": 12000,
+      "service_type": "PHARMACY",
+      "service_id": "DSP-0014",
+      "encounter_id": "ENC-0014"
+    },
+    {
+      "finding_id": "F-061",
+      "kind": "underbilled_service",
+      "category": "finance",
+      "source_ids": [
+        "DSP-0015",
+        "ENC-0015",
+        "LINE-0070"
+      ],
+      "reason": "Posted amounts below fictional expected tariff.",
+      "suggested_next_step": "Verify tariff, discounts and billing policy.",
+      "status": "OPEN",
+      "expected_ngn": 6000,
+      "posted_ngn": 5500,
+      "signed_difference_ngn": 500,
+      "service_type": "PHARMACY",
+      "service_id": "DSP-0015",
+      "encounter_id": "ENC-0015"
+    },
+    {
+      "finding_id": "F-062",
+      "kind": "underbilled_service",
+      "category": "finance",
+      "source_ids": [
+        "DSP-0016",
+        "ENC-0016",
+        "LINE-0071"
+      ],
+      "reason": "Posted amounts below fictional expected tariff.",
+      "suggested_next_step": "Verify tariff, discounts and billing policy.",
+      "status": "OPEN",
+      "expected_ngn": 5000,
+      "posted_ngn": 4500,
+      "signed_difference_ngn": 500,
+      "service_type": "PHARMACY",
+      "service_id": "DSP-0016",
+      "encounter_id": "ENC-0016"
+    },
+    {
+      "finding_id": "F-063",
+      "kind": "overbilled_service",
+      "category": "finance",
+      "source_ids": [
+        "DSP-0017",
+        "ENC-0017",
+        "LINE-0072"
+      ],
+      "reason": "Posted amounts above fictional expected tariff.",
+      "suggested_next_step": "Review charge and authorization; do not offset against other patients.",
+      "status": "OPEN",
+      "expected_ngn": 12000,
+      "posted_ngn": 13000,
+      "signed_difference_ngn": -1000,
+      "service_type": "PHARMACY",
+      "service_id": "DSP-0017",
+      "encounter_id": "ENC-0017"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "dataset_id": "EQUINOX-SYNTHETIC-V1",
+  "hospital_label": "Illustrative Hospital — synthetic data",
+  "synthetic": true,
+  "currency": "NGN",
+  "timezone": "UTC+01:00",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-07",
+  "as_of": "2026-12-10T12:00+01:00",
+  "lab_target_minutes": 120,
+  "outpatient_wait_target_minutes": 60,
+  "billing_grace_hours": 24,
+  "note": "All rates, policies, identifiers, episodes and targets are artificial. No real patient data or clinical standards."
+}

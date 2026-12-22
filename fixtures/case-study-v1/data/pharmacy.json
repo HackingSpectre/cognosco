@@ -1,0 +1,485 @@
+{
+  "source": "Pharmacy",
+  "dispenses": [
+    {
+      "dispense_id": "DSP-0001",
+      "encounter_ref": "ENC-0001",
+      "item_code": "ITEM-A",
+      "quantity": 2,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-01T09:55+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0002",
+      "encounter_ref": " enc_0002 ",
+      "item_code": "ITEM-B",
+      "quantity": 3,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-01T10:28+01:00",
+      "billing_policy": "WAIVED",
+      "policy_ref": "DEMO-DSP-EXEMPT-2"
+    },
+    {
+      "dispense_id": "DSP-0003",
+      "encounter_ref": "enc0003",
+      "item_code": "ITEM-C",
+      "quantity": 1,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-01T11:01+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0004",
+      "encounter_ref": "ENC-0004",
+      "item_code": "ITEM-A",
+      "quantity": 2,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-01T11:34+01:00",
+      "billing_policy": "BUNDLED",
+      "policy_ref": "DEMO-DSP-EXEMPT-4"
+    },
+    {
+      "dispense_id": "DSP-0005",
+      "encounter_ref": " enc_0005 ",
+      "item_code": "ITEM-B",
+      "quantity": 3,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-01T11:17+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0006",
+      "encounter_ref": "enc0006",
+      "item_code": "ITEM-C",
+      "quantity": 1,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-01T11:50+01:00",
+      "billing_policy": "COVERED_EXTERNALLY",
+      "policy_ref": "DEMO-DSP-EXEMPT-6"
+    },
+    {
+      "dispense_id": "DSP-0007",
+      "encounter_ref": "ENC-0007",
+      "item_code": "ITEM-A",
+      "quantity": 2,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-01T12:23+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0008",
+      "encounter_ref": " enc_0008 ",
+      "item_code": "ITEM-B",
+      "quantity": 3,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-01T12:56+01:00",
+      "billing_policy": "DEFERRED_BY_POLICY",
+      "policy_ref": "DEMO-DSP-EXEMPT-8"
+    },
+    {
+      "dispense_id": "DSP-0009",
+      "encounter_ref": "enc0009",
+      "item_code": "ITEM-C",
+      "quantity": 1,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-01T13:29+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0010",
+      "encounter_ref": "ENC-0010",
+      "item_code": "ITEM-A",
+      "quantity": 2,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-01T13:12+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0011",
+      "encounter_ref": " enc_0011 ",
+      "item_code": "ITEM-B",
+      "quantity": 3,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-01T13:45+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0012",
+      "encounter_ref": "enc0012",
+      "item_code": "ITEM-C",
+      "quantity": 1,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-01T14:18+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0013",
+      "encounter_ref": "ENC-0013",
+      "item_code": "ITEM-A",
+      "quantity": 2,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-02T10:15+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0014",
+      "encounter_ref": " enc_0014 ",
+      "item_code": "ITEM-B",
+      "quantity": 3,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-02T10:48+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0015",
+      "encounter_ref": "enc0015",
+      "item_code": "ITEM-C",
+      "quantity": 1,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-02T10:31+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0016",
+      "encounter_ref": "ENC-0016",
+      "item_code": "ITEM-A",
+      "quantity": 2,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-02T11:04+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0017",
+      "encounter_ref": " enc_0017 ",
+      "item_code": "ITEM-B",
+      "quantity": 3,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-02T10:31+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0018",
+      "encounter_ref": "enc0018",
+      "item_code": "ITEM-C",
+      "quantity": 1,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-02T11:01+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0019",
+      "encounter_ref": "ENC-0019",
+      "item_code": "ITEM-A",
+      "quantity": 2,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-02T11:31+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0020",
+      "encounter_ref": " enc_0020 ",
+      "item_code": "ITEM-B",
+      "quantity": 3,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-02T11:26+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0021",
+      "encounter_ref": "enc0021",
+      "item_code": "ITEM-C",
+      "quantity": 1,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-02T11:56+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0022",
+      "encounter_ref": "ENC-0022",
+      "item_code": "ITEM-A",
+      "quantity": 2,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-02T12:26+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0023",
+      "encounter_ref": " enc_0023 ",
+      "item_code": "ITEM-B",
+      "quantity": 3,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-02T12:56+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0024",
+      "encounter_ref": "enc0024",
+      "item_code": "ITEM-C",
+      "quantity": 1,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-02T13:26+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0025",
+      "encounter_ref": "ENC-0025",
+      "item_code": "ITEM-A",
+      "quantity": 2,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-03T08:45+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0026",
+      "encounter_ref": " enc_0026 ",
+      "item_code": "ITEM-B",
+      "quantity": 3,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-03T09:15+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0027",
+      "encounter_ref": "enc0027",
+      "item_code": "ITEM-C",
+      "quantity": 1,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-03T09:45+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0028",
+      "encounter_ref": "ENC-0028",
+      "item_code": "ITEM-A",
+      "quantity": 2,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-03T10:15+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0029",
+      "encounter_ref": " enc_0029 ",
+      "item_code": "ITEM-B",
+      "quantity": 3,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-03T10:45+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0030",
+      "encounter_ref": "enc0030",
+      "item_code": "ITEM-C",
+      "quantity": 1,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-03T10:40+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0031",
+      "encounter_ref": "ENC-0031",
+      "item_code": "ITEM-A",
+      "quantity": 2,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-03T11:10+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0032",
+      "encounter_ref": " enc_0032 ",
+      "item_code": "ITEM-B",
+      "quantity": 3,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-03T11:40+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0033",
+      "encounter_ref": "enc0033",
+      "item_code": "ITEM-C",
+      "quantity": 1,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-03T12:10+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0034",
+      "encounter_ref": "ENC-0034",
+      "item_code": "ITEM-A",
+      "quantity": 2,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-03T12:40+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0035",
+      "encounter_ref": " enc_0035 ",
+      "item_code": "ITEM-B",
+      "quantity": 3,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-03T12:35+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0036",
+      "encounter_ref": "enc0036",
+      "item_code": "ITEM-C",
+      "quantity": 1,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-03T13:05+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0037",
+      "encounter_ref": "ENC-0037",
+      "item_code": "ITEM-A",
+      "quantity": 2,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-04T08:59+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0038",
+      "encounter_ref": " enc_0038 ",
+      "item_code": "ITEM-B",
+      "quantity": 3,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-04T09:29+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0039",
+      "encounter_ref": "enc0039",
+      "item_code": "ITEM-C",
+      "quantity": 1,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-04T09:59+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0040",
+      "encounter_ref": "ENC-0040",
+      "item_code": "ITEM-A",
+      "quantity": 2,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-04T09:54+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0041",
+      "encounter_ref": " enc_0041 ",
+      "item_code": "ITEM-B",
+      "quantity": 3,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-04T10:24+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0042",
+      "encounter_ref": "enc0042",
+      "item_code": "ITEM-C",
+      "quantity": 1,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-04T10:54+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0043",
+      "encounter_ref": "ENC-0043",
+      "item_code": "ITEM-A",
+      "quantity": 2,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-04T11:24+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0044",
+      "encounter_ref": " enc_0044 ",
+      "item_code": "ITEM-B",
+      "quantity": 3,
+      "dispense_status": "COMPLETED",
+      "dispensed_at": "2026-12-04T11:54+01:00",
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0045",
+      "encounter_ref": "enc0045",
+      "item_code": "ITEM-C",
+      "quantity": 1,
+      "dispense_status": "PENDING",
+      "dispensed_at": null,
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0046",
+      "encounter_ref": "ENC-0046",
+      "item_code": "ITEM-A",
+      "quantity": 2,
+      "dispense_status": "PENDING",
+      "dispensed_at": null,
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0047",
+      "encounter_ref": " enc_0047 ",
+      "item_code": "ITEM-B",
+      "quantity": 3,
+      "dispense_status": "PENDING",
+      "dispensed_at": null,
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    },
+    {
+      "dispense_id": "DSP-0048",
+      "encounter_ref": "enc0048",
+      "item_code": "ITEM-C",
+      "quantity": 1,
+      "dispense_status": "PENDING",
+      "dispensed_at": null,
+      "billing_policy": "STANDARD",
+      "policy_ref": null
+    }
+  ]
+}

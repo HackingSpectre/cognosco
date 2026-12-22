@@ -1,24 +1,25 @@
 {
-  "name": "cognosco",
+  "name": "equinox",
   "private": true,
   "scripts": {
-    "generate": "node data/generate.mjs",
-    "predev": "node data/generate.mjs",
-    "prebuild": "node data/generate.mjs",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "demo": "node data/generate.mjs && next dev",
-    "check": "node data/generate.mjs && npx tsx lib/selfcheck.ts"
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "test:reference": "cd fixtures/case-study-v1 && python3 -m unittest -v test_case_study.py",
+    "db:migrate": "tsx scripts/db-migrate.ts",
+    "waitlist:export": "tsx scripts/waitlist-export.ts"
   },
   "dependencies": {
-    "@phosphor-icons/react": "^2.1.10",
     "next": "^15.5.4",
+    "pg": "^8.23.1",
     "react": "^19.1.1",
     "react-dom": "^19.1.1"
   },
   "devDependencies": {
     "@types/node": "^22.19.0",
+    "@types/pg": "^8.23.1",
     "@types/react": "^19.1.13",
     "@types/react-dom": "^19.1.9",
     "tsx": "^4.20.5",

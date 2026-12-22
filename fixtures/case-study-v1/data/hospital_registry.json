@@ -1,0 +1,1017 @@
+{
+  "source": "Patient registry / encounters",
+  "patients": [
+    {
+      "patient_id": "PAT-0001",
+      "display_label": "Synthetic Patient 001",
+      "identity_token": "DEMO-IDENTITY-0001",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0002",
+      "display_label": "Synthetic Patient 002",
+      "identity_token": "DEMO-IDENTITY-0002",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0003",
+      "display_label": "Synthetic Patient 003",
+      "identity_token": "DEMO-IDENTITY-0003",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0004",
+      "display_label": "Synthetic Patient 004",
+      "identity_token": "DEMO-IDENTITY-0004",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0005",
+      "display_label": "Synthetic Patient 005",
+      "identity_token": "DEMO-IDENTITY-0005",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0006",
+      "display_label": "Synthetic Patient 006",
+      "identity_token": "DEMO-IDENTITY-0006",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0007",
+      "display_label": "Synthetic Patient 007",
+      "identity_token": "DEMO-IDENTITY-0007",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0008",
+      "display_label": "Synthetic Patient 008",
+      "identity_token": "DEMO-IDENTITY-0008",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0009",
+      "display_label": "Synthetic Patient 009",
+      "identity_token": "DEMO-IDENTITY-0009",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0010",
+      "display_label": "Synthetic Patient 010",
+      "identity_token": "DEMO-IDENTITY-0010",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0011",
+      "display_label": "Synthetic Patient 011",
+      "identity_token": "DEMO-IDENTITY-0011",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0012",
+      "display_label": "Synthetic Patient 012",
+      "identity_token": "DEMO-IDENTITY-0012",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0013",
+      "display_label": "Synthetic Patient 013",
+      "identity_token": "DEMO-IDENTITY-0013",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0014",
+      "display_label": "Synthetic Patient 014",
+      "identity_token": "DEMO-IDENTITY-0014",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0015",
+      "display_label": "Synthetic Patient 015",
+      "identity_token": "DEMO-IDENTITY-0015",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0016",
+      "display_label": "Synthetic Patient 016",
+      "identity_token": "DEMO-IDENTITY-0016",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0017",
+      "display_label": "Synthetic Patient 017",
+      "identity_token": "DEMO-IDENTITY-0017",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0018",
+      "display_label": "Synthetic Patient 018",
+      "identity_token": "DEMO-IDENTITY-0018",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0019",
+      "display_label": "Synthetic Patient 019",
+      "identity_token": "DEMO-IDENTITY-0019",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0020",
+      "display_label": "Synthetic Patient 020",
+      "identity_token": "DEMO-IDENTITY-0020",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0021",
+      "display_label": "Synthetic Patient 021",
+      "identity_token": "DEMO-IDENTITY-0021",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0022",
+      "display_label": "Synthetic Patient 022",
+      "identity_token": "DEMO-IDENTITY-0022",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0023",
+      "display_label": "Synthetic Patient 023",
+      "identity_token": "DEMO-IDENTITY-0023",
+      "registration_site_code": null
+    },
+    {
+      "patient_id": "PAT-0024",
+      "display_label": "Synthetic Patient 024",
+      "identity_token": "DEMO-IDENTITY-0024",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0025",
+      "display_label": "Synthetic Patient 025",
+      "identity_token": "DEMO-IDENTITY-0025",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0026",
+      "display_label": "Synthetic Patient 026",
+      "identity_token": "DEMO-IDENTITY-0026",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0027",
+      "display_label": "Synthetic Patient 027",
+      "identity_token": "DEMO-IDENTITY-0027",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0028",
+      "display_label": "Synthetic Patient 028",
+      "identity_token": "DEMO-IDENTITY-0028",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0029",
+      "display_label": "Synthetic Patient 029",
+      "identity_token": "DEMO-IDENTITY-0029",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0030",
+      "display_label": "Synthetic Patient 030",
+      "identity_token": "DEMO-IDENTITY-0030",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0031",
+      "display_label": "Synthetic Patient 031",
+      "identity_token": "DEMO-IDENTITY-0031",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0032",
+      "display_label": "Synthetic Patient 032",
+      "identity_token": "DEMO-IDENTITY-0032",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0033",
+      "display_label": "Synthetic Patient 033",
+      "identity_token": "DEMO-IDENTITY-0033",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0034",
+      "display_label": "Synthetic Patient 034",
+      "identity_token": "DEMO-IDENTITY-0034",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0035",
+      "display_label": "Synthetic Patient 035",
+      "identity_token": "DEMO-IDENTITY-0035",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0036",
+      "display_label": "Synthetic Patient 036",
+      "identity_token": "DEMO-IDENTITY-0036",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0037",
+      "display_label": "Synthetic Patient 037",
+      "identity_token": "DEMO-IDENTITY-0037",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0038",
+      "display_label": "Synthetic Patient 038",
+      "identity_token": "DEMO-IDENTITY-0038",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0039",
+      "display_label": "Synthetic Patient 039",
+      "identity_token": "DEMO-IDENTITY-0039",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0040",
+      "display_label": "Synthetic Patient 040",
+      "identity_token": "DEMO-IDENTITY-0040",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0041",
+      "display_label": "Synthetic Patient 041",
+      "identity_token": "DEMO-IDENTITY-0041",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0042",
+      "display_label": "Synthetic Patient 042",
+      "identity_token": "DEMO-IDENTITY-0042",
+      "registration_site_code": null
+    },
+    {
+      "patient_id": "PAT-0043",
+      "display_label": "Synthetic Patient 043",
+      "identity_token": "DEMO-IDENTITY-0043",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0044",
+      "display_label": "Synthetic Patient 044",
+      "identity_token": "DEMO-IDENTITY-0044",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0045",
+      "display_label": "Synthetic Patient 045",
+      "identity_token": "DEMO-IDENTITY-0045",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0046",
+      "display_label": "Synthetic Patient 046",
+      "identity_token": "DEMO-IDENTITY-0046",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0047",
+      "display_label": "Synthetic Patient 047",
+      "identity_token": "DEMO-IDENTITY-0047",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0048",
+      "display_label": "Synthetic Patient 048",
+      "identity_token": "DEMO-IDENTITY-0048",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0049",
+      "display_label": "Synthetic Patient 049",
+      "identity_token": "DEMO-IDENTITY-0049",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0050",
+      "display_label": "Synthetic Patient 050",
+      "identity_token": "DEMO-IDENTITY-0050",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0051",
+      "display_label": "Synthetic Patient 051",
+      "identity_token": "DEMO-IDENTITY-0051",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0052",
+      "display_label": "Synthetic Patient 052",
+      "identity_token": "DEMO-IDENTITY-0052",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0053",
+      "display_label": "Synthetic Patient 053",
+      "identity_token": "DEMO-IDENTITY-0053",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0054",
+      "display_label": "Synthetic Patient 054",
+      "identity_token": "DEMO-IDENTITY-0054",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0055",
+      "display_label": "Synthetic Patient 055",
+      "identity_token": "DEMO-IDENTITY-0055",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0056",
+      "display_label": "Synthetic Patient 056",
+      "identity_token": "DEMO-IDENTITY-0056",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0057",
+      "display_label": "Synthetic Patient 057",
+      "identity_token": "DEMO-IDENTITY-0057",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0058",
+      "display_label": "Synthetic Patient 058",
+      "identity_token": "DEMO-IDENTITY-0058",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0059",
+      "display_label": "Synthetic Patient 059",
+      "identity_token": "DEMO-IDENTITY-0059",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0060",
+      "display_label": "Synthetic Patient 060",
+      "identity_token": "DEMO-IDENTITY-0060",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0061",
+      "display_label": "Synthetic Patient 061",
+      "identity_token": "DEMO-IDENTITY-0061",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0062",
+      "display_label": "Synthetic Patient 062",
+      "identity_token": "DEMO-IDENTITY-0062",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0063",
+      "display_label": "Synthetic Patient 063",
+      "identity_token": "DEMO-IDENTITY-0063",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0064",
+      "display_label": "Synthetic Patient 064",
+      "identity_token": "DEMO-IDENTITY-0064",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0065",
+      "display_label": "Synthetic Patient 065",
+      "identity_token": "DEMO-IDENTITY-0065",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0066",
+      "display_label": "Synthetic Patient 066",
+      "identity_token": "DEMO-IDENTITY-0066",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0067",
+      "display_label": "Synthetic Patient 067",
+      "identity_token": "DEMO-IDENTITY-0067",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0068",
+      "display_label": "Synthetic Patient 068",
+      "identity_token": "DEMO-IDENTITY-0068",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0069",
+      "display_label": "Synthetic Patient 069",
+      "identity_token": "DEMO-IDENTITY-0069",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0070",
+      "display_label": "Synthetic Patient 070",
+      "identity_token": "DEMO-IDENTITY-0070",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0071",
+      "display_label": "Synthetic Patient 071",
+      "identity_token": "DEMO-IDENTITY-0071",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0072",
+      "display_label": "Synthetic Patient 072",
+      "identity_token": "DEMO-IDENTITY-0072",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0073",
+      "display_label": "Synthetic Registry Alias 073",
+      "identity_token": "DEMO-IDENTITY-0003",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0074",
+      "display_label": "Synthetic Registry Alias 074",
+      "identity_token": "DEMO-IDENTITY-0019",
+      "registration_site_code": "SITE-DEMO"
+    },
+    {
+      "patient_id": "PAT-0075",
+      "display_label": "Synthetic Registry Alias 075",
+      "identity_token": "DEMO-IDENTITY-0054",
+      "registration_site_code": "SITE-DEMO"
+    }
+  ],
+  "encounters": [
+    {
+      "encounter_id": "ENC-0001",
+      "patient_ref": "pat0001",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-01T08:00+01:00",
+      "service_started_at": "2026-12-01T09:25+01:00"
+    },
+    {
+      "encounter_id": "ENC-0002",
+      "patient_ref": "PAT-0002",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-01T08:23+01:00",
+      "service_started_at": "2026-12-01T09:58+01:00"
+    },
+    {
+      "encounter_id": "ENC-0003",
+      "patient_ref": " pat_0003 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-01T08:46+01:00",
+      "service_started_at": "2026-12-01T10:31+01:00"
+    },
+    {
+      "encounter_id": "ENC-0004",
+      "patient_ref": "pat0004",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-01T09:09+01:00",
+      "service_started_at": "2026-12-01T11:04+01:00"
+    },
+    {
+      "encounter_id": "ENC-0005",
+      "patient_ref": "PAT-0005",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-01T09:32+01:00",
+      "service_started_at": "2026-12-01T10:47+01:00"
+    },
+    {
+      "encounter_id": "ENC-0006",
+      "patient_ref": " pat_0006 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-01T09:55+01:00",
+      "service_started_at": "2026-12-01T11:20+01:00"
+    },
+    {
+      "encounter_id": "ENC-0007",
+      "patient_ref": "pat0007",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-01T10:18+01:00",
+      "service_started_at": "2026-12-01T11:53+01:00"
+    },
+    {
+      "encounter_id": "ENC-0008",
+      "patient_ref": "PAT-0008",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-01T10:41+01:00",
+      "service_started_at": "2026-12-01T12:26+01:00"
+    },
+    {
+      "encounter_id": "ENC-0009",
+      "patient_ref": " pat_0009 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-01T11:04+01:00",
+      "service_started_at": "2026-12-01T12:59+01:00"
+    },
+    {
+      "encounter_id": "ENC-0010",
+      "patient_ref": "pat0010",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-01T11:27+01:00",
+      "service_started_at": "2026-12-01T12:42+01:00"
+    },
+    {
+      "encounter_id": "ENC-0011",
+      "patient_ref": "PAT-0011",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-01T11:50+01:00",
+      "service_started_at": "2026-12-01T13:15+01:00"
+    },
+    {
+      "encounter_id": "ENC-0012",
+      "patient_ref": " pat_0012 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-01T12:13+01:00",
+      "service_started_at": "2026-12-01T13:48+01:00"
+    },
+    {
+      "encounter_id": "ENC-0013",
+      "patient_ref": "pat0013",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-02T08:00+01:00",
+      "service_started_at": "2026-12-02T09:45+01:00"
+    },
+    {
+      "encounter_id": "ENC-0014",
+      "patient_ref": "PAT-0014",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-02T08:23+01:00",
+      "service_started_at": "2026-12-02T10:18+01:00"
+    },
+    {
+      "encounter_id": "ENC-0015",
+      "patient_ref": " pat_0015 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-02T08:46+01:00",
+      "service_started_at": "2026-12-02T10:01+01:00"
+    },
+    {
+      "encounter_id": "ENC-0016",
+      "patient_ref": "pat0016",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-02T09:09+01:00",
+      "service_started_at": "2026-12-02T10:34+01:00"
+    },
+    {
+      "encounter_id": "ENC-0017",
+      "patient_ref": "PAT-0017",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-02T09:32+01:00",
+      "service_started_at": "2026-12-02T10:01+01:00"
+    },
+    {
+      "encounter_id": "ENC-0018",
+      "patient_ref": " pat_0018 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-02T09:55+01:00",
+      "service_started_at": "2026-12-02T10:31+01:00"
+    },
+    {
+      "encounter_id": "ENC-0019",
+      "patient_ref": "pat0019",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-02T10:18+01:00",
+      "service_started_at": "2026-12-02T11:01+01:00"
+    },
+    {
+      "encounter_id": "ENC-0020",
+      "patient_ref": "PAT-0020",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-02T10:41+01:00",
+      "service_started_at": "2026-12-02T10:56+01:00"
+    },
+    {
+      "encounter_id": "ENC-0021",
+      "patient_ref": " pat_0021 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-02T11:04+01:00",
+      "service_started_at": "2026-12-02T11:26+01:00"
+    },
+    {
+      "encounter_id": "ENC-0022",
+      "patient_ref": "pat0022",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-02T11:27+01:00",
+      "service_started_at": "2026-12-02T11:56+01:00"
+    },
+    {
+      "encounter_id": "ENC-0023",
+      "patient_ref": "PAT-0023",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-02T11:50+01:00",
+      "service_started_at": "2026-12-02T12:26+01:00"
+    },
+    {
+      "encounter_id": "ENC-0024",
+      "patient_ref": " pat_0024 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-02T12:13+01:00",
+      "service_started_at": "2026-12-02T12:56+01:00"
+    },
+    {
+      "encounter_id": "ENC-0025",
+      "patient_ref": "pat0025",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-03T08:00+01:00",
+      "service_started_at": "2026-12-03T08:15+01:00"
+    },
+    {
+      "encounter_id": "ENC-0026",
+      "patient_ref": "PAT-0026",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-03T08:23+01:00",
+      "service_started_at": "2026-12-03T08:45+01:00"
+    },
+    {
+      "encounter_id": "ENC-0027",
+      "patient_ref": " pat_0027 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-03T08:46+01:00",
+      "service_started_at": "2026-12-03T09:15+01:00"
+    },
+    {
+      "encounter_id": "ENC-0028",
+      "patient_ref": "pat0028",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-03T09:09+01:00",
+      "service_started_at": "2026-12-03T09:45+01:00"
+    },
+    {
+      "encounter_id": "ENC-0029",
+      "patient_ref": "PAT-0029",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-03T09:32+01:00",
+      "service_started_at": "2026-12-03T10:15+01:00"
+    },
+    {
+      "encounter_id": "ENC-0030",
+      "patient_ref": " pat_0030 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-03T09:55+01:00",
+      "service_started_at": "2026-12-03T10:10+01:00"
+    },
+    {
+      "encounter_id": "ENC-0031",
+      "patient_ref": "pat0031",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-03T10:18+01:00",
+      "service_started_at": "2026-12-03T10:40+01:00"
+    },
+    {
+      "encounter_id": "ENC-0032",
+      "patient_ref": "PAT-0032",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-03T10:41+01:00",
+      "service_started_at": "2026-12-03T11:10+01:00"
+    },
+    {
+      "encounter_id": "ENC-0033",
+      "patient_ref": " pat_0033 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-03T11:04+01:00",
+      "service_started_at": "2026-12-03T11:40+01:00"
+    },
+    {
+      "encounter_id": "ENC-0034",
+      "patient_ref": "pat0034",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-03T11:27+01:00",
+      "service_started_at": "2026-12-03T12:10+01:00"
+    },
+    {
+      "encounter_id": "ENC-0035",
+      "patient_ref": "PAT-0035",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-03T11:50+01:00",
+      "service_started_at": "2026-12-03T12:05+01:00"
+    },
+    {
+      "encounter_id": "ENC-0036",
+      "patient_ref": " pat_0036 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-03T12:13+01:00",
+      "service_started_at": "2026-12-03T12:35+01:00"
+    },
+    {
+      "encounter_id": "ENC-0037",
+      "patient_ref": "pat0037",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-04T08:00+01:00",
+      "service_started_at": "2026-12-04T08:29+01:00"
+    },
+    {
+      "encounter_id": "ENC-0038",
+      "patient_ref": "PAT-0038",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-04T08:23+01:00",
+      "service_started_at": "2026-12-04T08:59+01:00"
+    },
+    {
+      "encounter_id": "ENC-0039",
+      "patient_ref": " pat_0039 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-04T08:46+01:00",
+      "service_started_at": "2026-12-04T09:29+01:00"
+    },
+    {
+      "encounter_id": "ENC-0040",
+      "patient_ref": "pat0040",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-04T09:09+01:00",
+      "service_started_at": "2026-12-04T09:24+01:00"
+    },
+    {
+      "encounter_id": "ENC-0041",
+      "patient_ref": "PAT-0041",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-04T09:32+01:00",
+      "service_started_at": "2026-12-04T09:54+01:00"
+    },
+    {
+      "encounter_id": "ENC-0042",
+      "patient_ref": " pat_0042 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-04T09:55+01:00",
+      "service_started_at": "2026-12-04T10:24+01:00"
+    },
+    {
+      "encounter_id": "ENC-0043",
+      "patient_ref": "pat0043",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-04T10:18+01:00",
+      "service_started_at": "2026-12-04T10:54+01:00"
+    },
+    {
+      "encounter_id": "ENC-0044",
+      "patient_ref": "PAT-0044",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-04T10:41+01:00",
+      "service_started_at": "2026-12-04T11:24+01:00"
+    },
+    {
+      "encounter_id": "ENC-0045",
+      "patient_ref": " pat_0045 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-04T11:04+01:00",
+      "service_started_at": "2026-12-04T11:19+01:00"
+    },
+    {
+      "encounter_id": "ENC-0046",
+      "patient_ref": "pat0046",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-04T11:27+01:00",
+      "service_started_at": "2026-12-04T11:49+01:00"
+    },
+    {
+      "encounter_id": "ENC-0047",
+      "patient_ref": "PAT-0047",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-04T11:50+01:00",
+      "service_started_at": "2026-12-04T12:19+01:00"
+    },
+    {
+      "encounter_id": "ENC-0048",
+      "patient_ref": " pat_0048 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-04T12:13+01:00",
+      "service_started_at": "2026-12-04T12:49+01:00"
+    },
+    {
+      "encounter_id": "ENC-0049",
+      "patient_ref": "pat0049",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-05T08:00+01:00",
+      "service_started_at": "2026-12-05T08:43+01:00"
+    },
+    {
+      "encounter_id": "ENC-0050",
+      "patient_ref": "PAT-0050",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-05T08:23+01:00",
+      "service_started_at": "2026-12-05T08:38+01:00"
+    },
+    {
+      "encounter_id": "ENC-0051",
+      "patient_ref": " pat_0051 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-05T08:46+01:00",
+      "service_started_at": "2026-12-05T09:08+01:00"
+    },
+    {
+      "encounter_id": "ENC-0052",
+      "patient_ref": "pat0052",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-05T09:09+01:00",
+      "service_started_at": "2026-12-05T09:38+01:00"
+    },
+    {
+      "encounter_id": "ENC-0053",
+      "patient_ref": "PAT-0053",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-05T09:32+01:00",
+      "service_started_at": "2026-12-05T10:08+01:00"
+    },
+    {
+      "encounter_id": "ENC-0054",
+      "patient_ref": " pat_0054 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-05T09:55+01:00",
+      "service_started_at": "2026-12-05T10:38+01:00"
+    },
+    {
+      "encounter_id": "ENC-0055",
+      "patient_ref": "pat0055",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-05T10:18+01:00",
+      "service_started_at": "2026-12-05T10:33+01:00"
+    },
+    {
+      "encounter_id": "ENC-0056",
+      "patient_ref": "PAT-0056",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-05T10:41+01:00",
+      "service_started_at": "2026-12-05T11:03+01:00"
+    },
+    {
+      "encounter_id": "ENC-0057",
+      "patient_ref": " pat_0057 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-05T11:04+01:00",
+      "service_started_at": "2026-12-05T11:33+01:00"
+    },
+    {
+      "encounter_id": "ENC-0058",
+      "patient_ref": "pat0058",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-05T11:27+01:00",
+      "service_started_at": "2026-12-05T12:03+01:00"
+    },
+    {
+      "encounter_id": "ENC-0059",
+      "patient_ref": "PAT-0059",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-05T11:50+01:00",
+      "service_started_at": "2026-12-05T12:33+01:00"
+    },
+    {
+      "encounter_id": "ENC-0060",
+      "patient_ref": " pat_0060 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-05T12:13+01:00",
+      "service_started_at": "2026-12-05T12:28+01:00"
+    },
+    {
+      "encounter_id": "ENC-0061",
+      "patient_ref": "pat0061",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-06T08:00+01:00",
+      "service_started_at": "2026-12-06T08:22+01:00"
+    },
+    {
+      "encounter_id": "ENC-0062",
+      "patient_ref": "PAT-0062",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-06T08:23+01:00",
+      "service_started_at": "2026-12-06T08:52+01:00"
+    },
+    {
+      "encounter_id": "ENC-0063",
+      "patient_ref": " pat_0063 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-06T08:46+01:00",
+      "service_started_at": "2026-12-06T09:22+01:00"
+    },
+    {
+      "encounter_id": "ENC-0064",
+      "patient_ref": "pat0064",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-06T09:09+01:00",
+      "service_started_at": "2026-12-06T09:52+01:00"
+    },
+    {
+      "encounter_id": "ENC-0065",
+      "patient_ref": "PAT-0065",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-06T09:32+01:00",
+      "service_started_at": "2026-12-06T09:47+01:00"
+    },
+    {
+      "encounter_id": "ENC-0066",
+      "patient_ref": " pat_0066 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-06T09:55+01:00",
+      "service_started_at": "2026-12-06T10:17+01:00"
+    },
+    {
+      "encounter_id": "ENC-0067",
+      "patient_ref": "pat0067",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-06T10:18+01:00",
+      "service_started_at": "2026-12-06T10:47+01:00"
+    },
+    {
+      "encounter_id": "ENC-0068",
+      "patient_ref": "PAT-0068",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-06T10:41+01:00",
+      "service_started_at": "2026-12-06T11:17+01:00"
+    },
+    {
+      "encounter_id": "ENC-0069",
+      "patient_ref": " pat_0069 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-06T11:04+01:00",
+      "service_started_at": "2026-12-06T11:47+01:00"
+    },
+    {
+      "encounter_id": "ENC-0070",
+      "patient_ref": "pat0070",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-06T11:27+01:00",
+      "service_started_at": "2026-12-06T11:42+01:00"
+    },
+    {
+      "encounter_id": "ENC-0071",
+      "patient_ref": "PAT-0071",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-06T11:50+01:00",
+      "service_started_at": "2026-12-06T12:12+01:00"
+    },
+    {
+      "encounter_id": "ENC-0072",
+      "patient_ref": " pat_0072 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-06T12:13+01:00",
+      "service_started_at": "2026-12-06T12:42+01:00"
+    },
+    {
+      "encounter_id": "ENC-0073",
+      "patient_ref": "pat0001",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-07T08:00+01:00",
+      "service_started_at": "2026-12-07T08:36+01:00"
+    },
+    {
+      "encounter_id": "ENC-0074",
+      "patient_ref": "PAT-0002",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-07T08:23+01:00",
+      "service_started_at": "2026-12-07T09:06+01:00"
+    },
+    {
+      "encounter_id": "ENC-0075",
+      "patient_ref": " pat_0003 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-07T08:46+01:00",
+      "service_started_at": "2026-12-07T09:01+01:00"
+    },
+    {
+      "encounter_id": "ENC-0076",
+      "patient_ref": "pat0004",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-07T09:09+01:00",
+      "service_started_at": "2026-12-07T09:31+01:00"
+    },
+    {
+      "encounter_id": "ENC-0077",
+      "patient_ref": "PAT-0005",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-07T09:32+01:00",
+      "service_started_at": "2026-12-07T10:01+01:00"
+    },
+    {
+      "encounter_id": "ENC-0078",
+      "patient_ref": " pat_0006 ",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-07T09:55+01:00",
+      "service_started_at": "2026-12-07T10:31+01:00"
+    },
+    {
+      "encounter_id": "ENC-0079",
+      "patient_ref": "pat0007",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-07T10:18+01:00",
+      "service_started_at": null
+    },
+    {
+      "encounter_id": "ENC-0080",
+      "patient_ref": "PAT-0008",
+      "department": "Outpatient",
+      "arrival_at": "2026-12-07T10:41+01:00",
+      "service_started_at": "2026-12-07T10:31+01:00"
+    }
+  ]
+}

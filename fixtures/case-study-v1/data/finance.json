@@ -1,0 +1,1694 @@
+{
+  "source": "Finance",
+  "tariffs_ngn": {
+    "LAB-A": 7000,
+    "LAB-B": 9500,
+    "LAB-C": 12500,
+    "ITEM-A": 2500,
+    "ITEM-B": 4000,
+    "ITEM-C": 6000
+  },
+  "invoices": [
+    {
+      "invoice_id": "INV-0001",
+      "encounter_ref": "ENC-0001",
+      "status": "POSTED",
+      "total_ngn": 12000
+    },
+    {
+      "invoice_id": "INV-0003",
+      "encounter_ref": "ENC-0003",
+      "status": "POSTED",
+      "total_ngn": 18500
+    },
+    {
+      "invoice_id": "INV-0005",
+      "encounter_ref": "ENC-0005",
+      "status": "POSTED",
+      "total_ngn": 21500
+    },
+    {
+      "invoice_id": "INV-0007",
+      "encounter_ref": "ENC-0007",
+      "status": "POSTED",
+      "total_ngn": 12000
+    },
+    {
+      "invoice_id": "INV-0009",
+      "encounter_ref": "ENC-0009",
+      "status": "POSTED",
+      "total_ngn": 18500
+    },
+    {
+      "invoice_id": "INV-0010",
+      "encounter_ref": "ENC-0010",
+      "status": "POSTED",
+      "total_ngn": 12000
+    },
+    {
+      "invoice_id": "INV-0015",
+      "encounter_ref": "ENC-0015",
+      "status": "POSTED",
+      "total_ngn": 5500
+    },
+    {
+      "invoice_id": "INV-0016",
+      "encounter_ref": "ENC-0016",
+      "status": "POSTED",
+      "total_ngn": 4500
+    },
+    {
+      "invoice_id": "INV-0017",
+      "encounter_ref": "ENC-0017",
+      "status": "POSTED",
+      "total_ngn": 21500
+    },
+    {
+      "invoice_id": "INV-0018",
+      "encounter_ref": "ENC-0018",
+      "status": "POSTED",
+      "total_ngn": 17500
+    },
+    {
+      "invoice_id": "INV-0019",
+      "encounter_ref": "ENC-0019",
+      "status": "POSTED",
+      "total_ngn": 11000
+    },
+    {
+      "invoice_id": "INV-0020",
+      "encounter_ref": "ENC-0020",
+      "status": "POSTED",
+      "total_ngn": 23000
+    },
+    {
+      "invoice_id": "INV-0021",
+      "encounter_ref": "ENC-0021",
+      "status": "POSTED",
+      "total_ngn": 18500
+    },
+    {
+      "invoice_id": "INV-0022",
+      "encounter_ref": "ENC-0022",
+      "status": "POSTED",
+      "total_ngn": 12000
+    },
+    {
+      "invoice_id": "INV-0023",
+      "encounter_ref": "ENC-0023",
+      "status": "POSTED",
+      "total_ngn": 21500
+    },
+    {
+      "invoice_id": "INV-0024",
+      "encounter_ref": "ENC-0024",
+      "status": "POSTED",
+      "total_ngn": 18500
+    },
+    {
+      "invoice_id": "INV-0025",
+      "encounter_ref": "ENC-0025",
+      "status": "POSTED",
+      "total_ngn": 12000
+    },
+    {
+      "invoice_id": "INV-0026",
+      "encounter_ref": "ENC-0026",
+      "status": "POSTED",
+      "total_ngn": 21500
+    },
+    {
+      "invoice_id": "INV-0027",
+      "encounter_ref": "ENC-0027",
+      "status": "POSTED",
+      "total_ngn": 18500
+    },
+    {
+      "invoice_id": "INV-0028",
+      "encounter_ref": "ENC-0028",
+      "status": "POSTED",
+      "total_ngn": 12000
+    },
+    {
+      "invoice_id": "INV-0029",
+      "encounter_ref": "ENC-0029",
+      "status": "POSTED",
+      "total_ngn": 21500
+    },
+    {
+      "invoice_id": "INV-0030",
+      "encounter_ref": "ENC-0030",
+      "status": "POSTED",
+      "total_ngn": 18500
+    },
+    {
+      "invoice_id": "INV-0031",
+      "encounter_ref": "ENC-0031",
+      "status": "POSTED",
+      "total_ngn": 12000
+    },
+    {
+      "invoice_id": "INV-0032",
+      "encounter_ref": "ENC-0032",
+      "status": "POSTED",
+      "total_ngn": 21500
+    },
+    {
+      "invoice_id": "INV-0033",
+      "encounter_ref": "ENC-0033",
+      "status": "POSTED",
+      "total_ngn": 18500
+    },
+    {
+      "invoice_id": "INV-0034",
+      "encounter_ref": "ENC-0034",
+      "status": "POSTED",
+      "total_ngn": 12000
+    },
+    {
+      "invoice_id": "INV-0035",
+      "encounter_ref": "ENC-0035",
+      "status": "POSTED",
+      "total_ngn": 21500
+    },
+    {
+      "invoice_id": "INV-0036",
+      "encounter_ref": "ENC-0036",
+      "status": "POSTED",
+      "total_ngn": 18500
+    },
+    {
+      "invoice_id": "INV-0037",
+      "encounter_ref": "ENC-0037",
+      "status": "POSTED",
+      "total_ngn": 12000
+    },
+    {
+      "invoice_id": "INV-0038",
+      "encounter_ref": "ENC-0038",
+      "status": "POSTED",
+      "total_ngn": 21500
+    },
+    {
+      "invoice_id": "INV-0039",
+      "encounter_ref": "ENC-0039",
+      "status": "POSTED",
+      "total_ngn": 18500
+    },
+    {
+      "invoice_id": "INV-0040",
+      "encounter_ref": "ENC-0040",
+      "status": "POSTED",
+      "total_ngn": 12000
+    },
+    {
+      "invoice_id": "INV-0041",
+      "encounter_ref": "ENC-0041",
+      "status": "POSTED",
+      "total_ngn": 21500
+    },
+    {
+      "invoice_id": "INV-0042",
+      "encounter_ref": "ENC-0042",
+      "status": "POSTED",
+      "total_ngn": 18500
+    },
+    {
+      "invoice_id": "INV-0043",
+      "encounter_ref": "ENC-0043",
+      "status": "POSTED",
+      "total_ngn": 12000
+    },
+    {
+      "invoice_id": "INV-0044",
+      "encounter_ref": "ENC-0044",
+      "status": "POSTED",
+      "total_ngn": 21500
+    },
+    {
+      "invoice_id": "INV-0045",
+      "encounter_ref": "ENC-0045",
+      "status": "POSTED",
+      "total_ngn": 12500
+    },
+    {
+      "invoice_id": "INV-0046",
+      "encounter_ref": "ENC-0046",
+      "status": "POSTED",
+      "total_ngn": 7000
+    },
+    {
+      "invoice_id": "INV-0047",
+      "encounter_ref": "ENC-0047",
+      "status": "POSTED",
+      "total_ngn": 9500
+    },
+    {
+      "invoice_id": "INV-0048",
+      "encounter_ref": "ENC-0048",
+      "status": "POSTED",
+      "total_ngn": 12500
+    },
+    {
+      "invoice_id": "INV-0049",
+      "encounter_ref": "ENC-0049",
+      "status": "POSTED",
+      "total_ngn": 7000
+    },
+    {
+      "invoice_id": "INV-0050",
+      "encounter_ref": "ENC-0050",
+      "status": "POSTED",
+      "total_ngn": 9500
+    },
+    {
+      "invoice_id": "INV-0051",
+      "encounter_ref": "ENC-0051",
+      "status": "POSTED",
+      "total_ngn": 12500
+    },
+    {
+      "invoice_id": "INV-0052",
+      "encounter_ref": "ENC-0052",
+      "status": "POSTED",
+      "total_ngn": 7000
+    },
+    {
+      "invoice_id": "INV-0053",
+      "encounter_ref": "ENC-0053",
+      "status": "POSTED",
+      "total_ngn": 9500
+    },
+    {
+      "invoice_id": "INV-0054",
+      "encounter_ref": "ENC-0054",
+      "status": "POSTED",
+      "total_ngn": 12500
+    },
+    {
+      "invoice_id": "INV-0055",
+      "encounter_ref": "ENC-0055",
+      "status": "POSTED",
+      "total_ngn": 7000
+    },
+    {
+      "invoice_id": "INV-0056",
+      "encounter_ref": "ENC-0056",
+      "status": "POSTED",
+      "total_ngn": 9500
+    },
+    {
+      "invoice_id": "INV-0057",
+      "encounter_ref": "ENC-0057",
+      "status": "POSTED",
+      "total_ngn": 12500
+    },
+    {
+      "invoice_id": "INV-0058",
+      "encounter_ref": "ENC-0058",
+      "status": "POSTED",
+      "total_ngn": 7000
+    },
+    {
+      "invoice_id": "INV-0059",
+      "encounter_ref": "ENC-0059",
+      "status": "POSTED",
+      "total_ngn": 9500
+    },
+    {
+      "invoice_id": "INV-0060",
+      "encounter_ref": "ENC-0060",
+      "status": "POSTED",
+      "total_ngn": 12500
+    },
+    {
+      "invoice_id": "INV-0061",
+      "encounter_ref": "ENC-0061",
+      "status": "POSTED",
+      "total_ngn": 7000
+    },
+    {
+      "invoice_id": "INV-0062",
+      "encounter_ref": "ENC-0062",
+      "status": "POSTED",
+      "total_ngn": 9500
+    },
+    {
+      "invoice_id": "INV-0063",
+      "encounter_ref": "ENC-0063",
+      "status": "POSTED",
+      "total_ngn": 12500
+    },
+    {
+      "invoice_id": "INV-0064",
+      "encounter_ref": "ENC-0064",
+      "status": "POSTED",
+      "total_ngn": 7000
+    },
+    {
+      "invoice_id": "INV-0065",
+      "encounter_ref": "ENC-0065",
+      "status": "POSTED",
+      "total_ngn": 14000
+    },
+    {
+      "invoice_id": "INV-0066",
+      "encounter_ref": "ENC-0066",
+      "status": "POSTED",
+      "total_ngn": 12500
+    },
+    {
+      "invoice_id": "INV-0067",
+      "encounter_ref": "ENC-0067",
+      "status": "POSTED",
+      "total_ngn": 7000
+    },
+    {
+      "invoice_id": "INV-0068",
+      "encounter_ref": "ENC-0068",
+      "status": "POSTED",
+      "total_ngn": 9500
+    },
+    {
+      "invoice_id": "INV-0069",
+      "encounter_ref": "ENC-0069",
+      "status": "POSTED",
+      "total_ngn": 12500
+    },
+    {
+      "invoice_id": "INV-0070",
+      "encounter_ref": "ENC-0070",
+      "status": "POSTED",
+      "total_ngn": 7000
+    },
+    {
+      "invoice_id": "INV-0071",
+      "encounter_ref": "ENC-0071",
+      "status": "POSTED",
+      "total_ngn": 9500
+    },
+    {
+      "invoice_id": "INV-0072",
+      "encounter_ref": "ENC-0072",
+      "status": "POSTED",
+      "total_ngn": 12500
+    }
+  ],
+  "invoice_lines": [
+    {
+      "invoice_line_id": "LINE-0001",
+      "invoice_id": "INV-0001",
+      "encounter_ref": " enc_0001 ",
+      "service_type": "LAB",
+      "service_ref": "lab0001",
+      "status": "POSTED",
+      "amount_ngn": 7000
+    },
+    {
+      "invoice_line_id": "LINE-0002",
+      "invoice_id": "INV-0003",
+      "encounter_ref": "ENC-0003",
+      "service_type": "LAB",
+      "service_ref": " lab_0003 ",
+      "status": "POSTED",
+      "amount_ngn": 12500
+    },
+    {
+      "invoice_line_id": "LINE-0003",
+      "invoice_id": "INV-0005",
+      "encounter_ref": "enc0005",
+      "service_type": "LAB",
+      "service_ref": "LAB-0005",
+      "status": "POSTED",
+      "amount_ngn": 9500
+    },
+    {
+      "invoice_line_id": "LINE-0004",
+      "invoice_id": "INV-0007",
+      "encounter_ref": " enc_0007 ",
+      "service_type": "LAB",
+      "service_ref": "lab0007",
+      "status": "POSTED",
+      "amount_ngn": 7000
+    },
+    {
+      "invoice_line_id": "LINE-0005",
+      "invoice_id": "INV-0009",
+      "encounter_ref": "ENC-0009",
+      "service_type": "LAB",
+      "service_ref": " lab_0009 ",
+      "status": "POSTED",
+      "amount_ngn": 12500
+    },
+    {
+      "invoice_line_id": "LINE-0006",
+      "invoice_id": "INV-0010",
+      "encounter_ref": " enc_0010 ",
+      "service_type": "LAB",
+      "service_ref": "lab0010",
+      "status": "POSTED",
+      "amount_ngn": 7000
+    },
+    {
+      "invoice_line_id": "LINE-0007",
+      "invoice_id": "INV-0017",
+      "encounter_ref": "enc0017",
+      "service_type": "LAB",
+      "service_ref": "LAB-0017",
+      "status": "POSTED",
+      "amount_ngn": 8500
+    },
+    {
+      "invoice_line_id": "LINE-0008",
+      "invoice_id": "INV-0018",
+      "encounter_ref": "ENC-0018",
+      "service_type": "LAB",
+      "service_ref": " lab_0018 ",
+      "status": "POSTED",
+      "amount_ngn": 11500
+    },
+    {
+      "invoice_line_id": "LINE-0009",
+      "invoice_id": "INV-0019",
+      "encounter_ref": " enc_0019 ",
+      "service_type": "LAB",
+      "service_ref": "lab0019",
+      "status": "POSTED",
+      "amount_ngn": 6000
+    },
+    {
+      "invoice_line_id": "LINE-0010",
+      "invoice_id": "INV-0020",
+      "encounter_ref": "enc0020",
+      "service_type": "LAB",
+      "service_ref": "LAB-0020",
+      "status": "POSTED",
+      "amount_ngn": 11000
+    },
+    {
+      "invoice_line_id": "LINE-0011",
+      "invoice_id": "INV-0021",
+      "encounter_ref": "ENC-0021",
+      "service_type": "LAB",
+      "service_ref": " lab_0021 ",
+      "status": "POSTED",
+      "amount_ngn": 3000
+    },
+    {
+      "invoice_line_id": "LINE-0012",
+      "invoice_id": "INV-0021",
+      "encounter_ref": "ENC-0021",
+      "service_type": "LAB",
+      "service_ref": " lab_0021 ",
+      "status": "POSTED",
+      "amount_ngn": 9500
+    },
+    {
+      "invoice_line_id": "LINE-0013",
+      "invoice_id": "INV-0022",
+      "encounter_ref": " enc_0022 ",
+      "service_type": "LAB",
+      "service_ref": "lab0022",
+      "status": "POSTED",
+      "amount_ngn": 7000
+    },
+    {
+      "invoice_line_id": "LINE-0014",
+      "invoice_id": "INV-0023",
+      "encounter_ref": "enc0023",
+      "service_type": "LAB",
+      "service_ref": "LAB-0023",
+      "status": "POSTED",
+      "amount_ngn": 9500
+    },
+    {
+      "invoice_line_id": "LINE-0015",
+      "invoice_id": "INV-0024",
+      "encounter_ref": "ENC-0024",
+      "service_type": "LAB",
+      "service_ref": " lab_0024 ",
+      "status": "POSTED",
+      "amount_ngn": 12500
+    },
+    {
+      "invoice_line_id": "LINE-0016",
+      "invoice_id": "INV-0025",
+      "encounter_ref": " enc_0025 ",
+      "service_type": "LAB",
+      "service_ref": "lab0025",
+      "status": "POSTED",
+      "amount_ngn": 7000
+    },
+    {
+      "invoice_line_id": "LINE-0017",
+      "invoice_id": "INV-0026",
+      "encounter_ref": "enc0026",
+      "service_type": "LAB",
+      "service_ref": "LAB-0026",
+      "status": "POSTED",
+      "amount_ngn": 9500
+    },
+    {
+      "invoice_line_id": "LINE-0018",
+      "invoice_id": "INV-0027",
+      "encounter_ref": "ENC-0027",
+      "service_type": "LAB",
+      "service_ref": " lab_0027 ",
+      "status": "POSTED",
+      "amount_ngn": 12500
+    },
+    {
+      "invoice_line_id": "LINE-0019",
+      "invoice_id": "INV-0028",
+      "encounter_ref": " enc_0028 ",
+      "service_type": "LAB",
+      "service_ref": "lab0028",
+      "status": "POSTED",
+      "amount_ngn": 7000
+    },
+    {
+      "invoice_line_id": "LINE-0020",
+      "invoice_id": "INV-0029",
+      "encounter_ref": "enc0029",
+      "service_type": "LAB",
+      "service_ref": "LAB-0029",
+      "status": "POSTED",
+      "amount_ngn": 9500
+    },
+    {
+      "invoice_line_id": "LINE-0021",
+      "invoice_id": "INV-0030",
+      "encounter_ref": "ENC-0030",
+      "service_type": "LAB",
+      "service_ref": " lab_0030 ",
+      "status": "POSTED",
+      "amount_ngn": 12500
+    },
+    {
+      "invoice_line_id": "LINE-0022",
+      "invoice_id": "INV-0031",
+      "encounter_ref": " enc_0031 ",
+      "service_type": "LAB",
+      "service_ref": "lab0031",
+      "status": "POSTED",
+      "amount_ngn": 7000
+    },
+    {
+      "invoice_line_id": "LINE-0023",
+      "invoice_id": "INV-0032",
+      "encounter_ref": "enc0032",
+      "service_type": "LAB",
+      "service_ref": "LAB-0032",
+      "status": "POSTED",
+      "amount_ngn": 9500
+    },
+    {
+      "invoice_line_id": "LINE-0024",
+      "invoice_id": "INV-0033",
+      "encounter_ref": "ENC-0033",
+      "service_type": "LAB",
+      "service_ref": " lab_0033 ",
+      "status": "POSTED",
+      "amount_ngn": 12500
+    },
+    {
+      "invoice_line_id": "LINE-0025",
+      "invoice_id": "INV-0034",
+      "encounter_ref": " enc_0034 ",
+      "service_type": "LAB",
+      "service_ref": "lab0034",
+      "status": "POSTED",
+      "amount_ngn": 7000
+    },
+    {
+      "invoice_line_id": "LINE-0026",
+      "invoice_id": "INV-0035",
+      "encounter_ref": "enc0035",
+      "service_type": "LAB",
+      "service_ref": "LAB-0035",
+      "status": "POSTED",
+      "amount_ngn": 9500
+    },
+    {
+      "invoice_line_id": "LINE-0027",
+      "invoice_id": "INV-0036",
+      "encounter_ref": "ENC-0036",
+      "service_type": "LAB",
+      "service_ref": " lab_0036 ",
+      "status": "POSTED",
+      "amount_ngn": 12500
+    },
+    {
+      "invoice_line_id": "LINE-0028",
+      "invoice_id": "INV-0037",
+      "encounter_ref": " enc_0037 ",
+      "service_type": "LAB",
+      "service_ref": "lab0037",
+      "status": "POSTED",
+      "amount_ngn": 7000
+    },
+    {
+      "invoice_line_id": "LINE-0029",
+      "invoice_id": "INV-0038",
+      "encounter_ref": "enc0038",
+      "service_type": "LAB",
+      "service_ref": "LAB-0038",
+      "status": "POSTED",
+      "amount_ngn": 9500
+    },
+    {
+      "invoice_line_id": "LINE-0030",
+      "invoice_id": "INV-0039",
+      "encounter_ref": "ENC-0039",
+      "service_type": "LAB",
+      "service_ref": " lab_0039 ",
+      "status": "POSTED",
+      "amount_ngn": 12500
+    },
+    {
+      "invoice_line_id": "LINE-0031",
+      "invoice_id": "INV-0040",
+      "encounter_ref": " enc_0040 ",
+      "service_type": "LAB",
+      "service_ref": "lab0040",
+      "status": "POSTED",
+      "amount_ngn": 7000
+    },
+    {
+      "invoice_line_id": "LINE-0032",
+      "invoice_id": "INV-0041",
+      "encounter_ref": "enc0041",
+      "service_type": "LAB",
+      "service_ref": "LAB-0041",
+      "status": "POSTED",
+      "amount_ngn": 9500
+    },
+    {
+      "invoice_line_id": "LINE-0033",
+      "invoice_id": "INV-0042",
+      "encounter_ref": "ENC-0042",
+      "service_type": "LAB",
+      "service_ref": " lab_0042 ",
+      "status": "POSTED",
+      "amount_ngn": 12500
+    },
+    {
+      "invoice_line_id": "LINE-0034",
+      "invoice_id": "INV-0043",
+      "encounter_ref": " enc_0043 ",
+      "service_type": "LAB",
+      "service_ref": "lab0043",
+      "status": "POSTED",
+      "amount_ngn": 7000
+    },
+    {
+      "invoice_line_id": "LINE-0035",
+      "invoice_id": "INV-0044",
+      "encounter_ref": "enc0044",
+      "service_type": "LAB",
+      "service_ref": "LAB-0044",
+      "status": "POSTED",
+      "amount_ngn": 9500
+    },
+    {
+      "invoice_line_id": "LINE-0036",
+      "invoice_id": "INV-0045",
+      "encounter_ref": "ENC-0045",
+      "service_type": "LAB",
+      "service_ref": " lab_0045 ",
+      "status": "POSTED",
+      "amount_ngn": 12500
+    },
+    {
+      "invoice_line_id": "LINE-0037",
+      "invoice_id": "INV-0046",
+      "encounter_ref": " enc_0046 ",
+      "service_type": "LAB",
+      "service_ref": "lab0046",
+      "status": "POSTED",
+      "amount_ngn": 7000
+    },
+    {
+      "invoice_line_id": "LINE-0038",
+      "invoice_id": "INV-0047",
+      "encounter_ref": "enc0047",
+      "service_type": "LAB",
+      "service_ref": "LAB-0047",
+      "status": "POSTED",
+      "amount_ngn": 9500
+    },
+    {
+      "invoice_line_id": "LINE-0039",
+      "invoice_id": "INV-0048",
+      "encounter_ref": "ENC-0048",
+      "service_type": "LAB",
+      "service_ref": " lab_0048 ",
+      "status": "POSTED",
+      "amount_ngn": 12500
+    },
+    {
+      "invoice_line_id": "LINE-0040",
+      "invoice_id": "INV-0049",
+      "encounter_ref": " enc_0049 ",
+      "service_type": "LAB",
+      "service_ref": "lab0049",
+      "status": "POSTED",
+      "amount_ngn": 7000
+    },
+    {
+      "invoice_line_id": "LINE-0041",
+      "invoice_id": "INV-0050",
+      "encounter_ref": "enc0050",
+      "service_type": "LAB",
+      "service_ref": "LAB-0050",
+      "status": "POSTED",
+      "amount_ngn": 9500
+    },
+    {
+      "invoice_line_id": "LINE-0042",
+      "invoice_id": "INV-0051",
+      "encounter_ref": "ENC-0051",
+      "service_type": "LAB",
+      "service_ref": " lab_0051 ",
+      "status": "POSTED",
+      "amount_ngn": 12500
+    },
+    {
+      "invoice_line_id": "LINE-0043",
+      "invoice_id": "INV-0052",
+      "encounter_ref": " enc_0052 ",
+      "service_type": "LAB",
+      "service_ref": "lab0052",
+      "status": "POSTED",
+      "amount_ngn": 7000
+    },
+    {
+      "invoice_line_id": "LINE-0044",
+      "invoice_id": "INV-0053",
+      "encounter_ref": "enc0053",
+      "service_type": "LAB",
+      "service_ref": "LAB-0053",
+      "status": "POSTED",
+      "amount_ngn": 9500
+    },
+    {
+      "invoice_line_id": "LINE-0045",
+      "invoice_id": "INV-0054",
+      "encounter_ref": "ENC-0054",
+      "service_type": "LAB",
+      "service_ref": " lab_0054 ",
+      "status": "POSTED",
+      "amount_ngn": 12500
+    },
+    {
+      "invoice_line_id": "LINE-0046",
+      "invoice_id": "INV-0055",
+      "encounter_ref": " enc_0055 ",
+      "service_type": "LAB",
+      "service_ref": "lab0055",
+      "status": "POSTED",
+      "amount_ngn": 7000
+    },
+    {
+      "invoice_line_id": "LINE-0047",
+      "invoice_id": "INV-0056",
+      "encounter_ref": "enc0056",
+      "service_type": "LAB",
+      "service_ref": "LAB-0056",
+      "status": "POSTED",
+      "amount_ngn": 9500
+    },
+    {
+      "invoice_line_id": "LINE-0048",
+      "invoice_id": "INV-0057",
+      "encounter_ref": "ENC-0057",
+      "service_type": "LAB",
+      "service_ref": " lab_0057 ",
+      "status": "POSTED",
+      "amount_ngn": 12500
+    },
+    {
+      "invoice_line_id": "LINE-0049",
+      "invoice_id": "INV-0058",
+      "encounter_ref": " enc_0058 ",
+      "service_type": "LAB",
+      "service_ref": "lab0058",
+      "status": "POSTED",
+      "amount_ngn": 7000
+    },
+    {
+      "invoice_line_id": "LINE-0050",
+      "invoice_id": "INV-0059",
+      "encounter_ref": "enc0059",
+      "service_type": "LAB",
+      "service_ref": "LAB-0059",
+      "status": "POSTED",
+      "amount_ngn": 9500
+    },
+    {
+      "invoice_line_id": "LINE-0051",
+      "invoice_id": "INV-0060",
+      "encounter_ref": "ENC-0060",
+      "service_type": "LAB",
+      "service_ref": " lab_0060 ",
+      "status": "POSTED",
+      "amount_ngn": 12500
+    },
+    {
+      "invoice_line_id": "LINE-0052",
+      "invoice_id": "INV-0061",
+      "encounter_ref": " enc_0061 ",
+      "service_type": "LAB",
+      "service_ref": "lab0061",
+      "status": "POSTED",
+      "amount_ngn": 7000
+    },
+    {
+      "invoice_line_id": "LINE-0053",
+      "invoice_id": "INV-0062",
+      "encounter_ref": "enc0062",
+      "service_type": "LAB",
+      "service_ref": "LAB-0062",
+      "status": "POSTED",
+      "amount_ngn": 9500
+    },
+    {
+      "invoice_line_id": "LINE-0054",
+      "invoice_id": "INV-0063",
+      "encounter_ref": "ENC-0063",
+      "service_type": "LAB",
+      "service_ref": " lab_0063 ",
+      "status": "POSTED",
+      "amount_ngn": 12500
+    },
+    {
+      "invoice_line_id": "LINE-0055",
+      "invoice_id": "INV-0064",
+      "encounter_ref": " enc_0064 ",
+      "service_type": "LAB",
+      "service_ref": "lab0064",
+      "status": "POSTED",
+      "amount_ngn": 7000
+    },
+    {
+      "invoice_line_id": "LINE-0056",
+      "invoice_id": "INV-0065",
+      "encounter_ref": "enc0065",
+      "service_type": "LAB",
+      "service_ref": "LAB-0065",
+      "status": "POSTED",
+      "amount_ngn": 9500
+    },
+    {
+      "invoice_line_id": "LINE-0057",
+      "invoice_id": "INV-0066",
+      "encounter_ref": "ENC-0066",
+      "service_type": "LAB",
+      "service_ref": " lab_0066 ",
+      "status": "POSTED",
+      "amount_ngn": 12500
+    },
+    {
+      "invoice_line_id": "LINE-0058",
+      "invoice_id": "INV-0067",
+      "encounter_ref": " enc_0067 ",
+      "service_type": "LAB",
+      "service_ref": "lab0067",
+      "status": "POSTED",
+      "amount_ngn": 7000
+    },
+    {
+      "invoice_line_id": "LINE-0059",
+      "invoice_id": "INV-0068",
+      "encounter_ref": "enc0068",
+      "service_type": "LAB",
+      "service_ref": "LAB-0068",
+      "status": "POSTED",
+      "amount_ngn": 9500
+    },
+    {
+      "invoice_line_id": "LINE-0060",
+      "invoice_id": "INV-0069",
+      "encounter_ref": "ENC-0069",
+      "service_type": "LAB",
+      "service_ref": " lab_0069 ",
+      "status": "POSTED",
+      "amount_ngn": 12500
+    },
+    {
+      "invoice_line_id": "LINE-0061",
+      "invoice_id": "INV-0070",
+      "encounter_ref": " enc_0070 ",
+      "service_type": "LAB",
+      "service_ref": "lab0070",
+      "status": "POSTED",
+      "amount_ngn": 7000
+    },
+    {
+      "invoice_line_id": "LINE-0062",
+      "invoice_id": "INV-0071",
+      "encounter_ref": "enc0071",
+      "service_type": "LAB",
+      "service_ref": "LAB-0071",
+      "status": "POSTED",
+      "amount_ngn": 9500
+    },
+    {
+      "invoice_line_id": "LINE-0063",
+      "invoice_id": "INV-0072",
+      "encounter_ref": "ENC-0072",
+      "service_type": "LAB",
+      "service_ref": " lab_0072 ",
+      "status": "POSTED",
+      "amount_ngn": 12500
+    },
+    {
+      "invoice_line_id": "LINE-0064",
+      "invoice_id": "INV-0001",
+      "encounter_ref": " enc_0001 ",
+      "service_type": "PHARMACY",
+      "service_ref": "dsp0001",
+      "status": "POSTED",
+      "amount_ngn": 5000
+    },
+    {
+      "invoice_line_id": "LINE-0065",
+      "invoice_id": "INV-0003",
+      "encounter_ref": "ENC-0003",
+      "service_type": "PHARMACY",
+      "service_ref": " dsp_0003 ",
+      "status": "POSTED",
+      "amount_ngn": 6000
+    },
+    {
+      "invoice_line_id": "LINE-0066",
+      "invoice_id": "INV-0005",
+      "encounter_ref": "enc0005",
+      "service_type": "PHARMACY",
+      "service_ref": "DSP-0005",
+      "status": "POSTED",
+      "amount_ngn": 12000
+    },
+    {
+      "invoice_line_id": "LINE-0067",
+      "invoice_id": "INV-0007",
+      "encounter_ref": " enc_0007 ",
+      "service_type": "PHARMACY",
+      "service_ref": "dsp0007",
+      "status": "POSTED",
+      "amount_ngn": 5000
+    },
+    {
+      "invoice_line_id": "LINE-0068",
+      "invoice_id": "INV-0009",
+      "encounter_ref": "ENC-0009",
+      "service_type": "PHARMACY",
+      "service_ref": " dsp_0009 ",
+      "status": "POSTED",
+      "amount_ngn": 6000
+    },
+    {
+      "invoice_line_id": "LINE-0069",
+      "invoice_id": "INV-0010",
+      "encounter_ref": " enc_0010 ",
+      "service_type": "PHARMACY",
+      "service_ref": "dsp0010",
+      "status": "POSTED",
+      "amount_ngn": 5000
+    },
+    {
+      "invoice_line_id": "LINE-0070",
+      "invoice_id": "INV-0015",
+      "encounter_ref": "ENC-0015",
+      "service_type": "PHARMACY",
+      "service_ref": " dsp_0015 ",
+      "status": "POSTED",
+      "amount_ngn": 5500
+    },
+    {
+      "invoice_line_id": "LINE-0071",
+      "invoice_id": "INV-0016",
+      "encounter_ref": " enc_0016 ",
+      "service_type": "PHARMACY",
+      "service_ref": "dsp0016",
+      "status": "POSTED",
+      "amount_ngn": 4500
+    },
+    {
+      "invoice_line_id": "LINE-0072",
+      "invoice_id": "INV-0017",
+      "encounter_ref": "enc0017",
+      "service_type": "PHARMACY",
+      "service_ref": "DSP-0017",
+      "status": "POSTED",
+      "amount_ngn": 13000
+    },
+    {
+      "invoice_line_id": "LINE-0073",
+      "invoice_id": "INV-0018",
+      "encounter_ref": "ENC-0018",
+      "service_type": "PHARMACY",
+      "service_ref": " dsp_0018 ",
+      "status": "POSTED",
+      "amount_ngn": 6000
+    },
+    {
+      "invoice_line_id": "LINE-0074",
+      "invoice_id": "INV-0019",
+      "encounter_ref": " enc_0019 ",
+      "service_type": "PHARMACY",
+      "service_ref": "dsp0019",
+      "status": "POSTED",
+      "amount_ngn": 5000
+    },
+    {
+      "invoice_line_id": "LINE-0075",
+      "invoice_id": "INV-0020",
+      "encounter_ref": "enc0020",
+      "service_type": "PHARMACY",
+      "service_ref": "DSP-0020",
+      "status": "POSTED",
+      "amount_ngn": 12000
+    },
+    {
+      "invoice_line_id": "LINE-0076",
+      "invoice_id": "INV-0021",
+      "encounter_ref": "ENC-0021",
+      "service_type": "PHARMACY",
+      "service_ref": " dsp_0021 ",
+      "status": "POSTED",
+      "amount_ngn": 6000
+    },
+    {
+      "invoice_line_id": "LINE-0077",
+      "invoice_id": "INV-0022",
+      "encounter_ref": " enc_0022 ",
+      "service_type": "PHARMACY",
+      "service_ref": "dsp0022",
+      "status": "POSTED",
+      "amount_ngn": 5000
+    },
+    {
+      "invoice_line_id": "LINE-0078",
+      "invoice_id": "INV-0023",
+      "encounter_ref": "enc0023",
+      "service_type": "PHARMACY",
+      "service_ref": "DSP-0023",
+      "status": "POSTED",
+      "amount_ngn": 12000
+    },
+    {
+      "invoice_line_id": "LINE-0079",
+      "invoice_id": "INV-0024",
+      "encounter_ref": "ENC-0024",
+      "service_type": "PHARMACY",
+      "service_ref": " dsp_0024 ",
+      "status": "POSTED",
+      "amount_ngn": 6000
+    },
+    {
+      "invoice_line_id": "LINE-0080",
+      "invoice_id": "INV-0025",
+      "encounter_ref": " enc_0025 ",
+      "service_type": "PHARMACY",
+      "service_ref": "dsp0025",
+      "status": "POSTED",
+      "amount_ngn": 5000
+    },
+    {
+      "invoice_line_id": "LINE-0081",
+      "invoice_id": "INV-0026",
+      "encounter_ref": "enc0026",
+      "service_type": "PHARMACY",
+      "service_ref": "DSP-0026",
+      "status": "POSTED",
+      "amount_ngn": 12000
+    },
+    {
+      "invoice_line_id": "LINE-0082",
+      "invoice_id": "INV-0027",
+      "encounter_ref": "ENC-0027",
+      "service_type": "PHARMACY",
+      "service_ref": " dsp_0027 ",
+      "status": "POSTED",
+      "amount_ngn": 6000
+    },
+    {
+      "invoice_line_id": "LINE-0083",
+      "invoice_id": "INV-0028",
+      "encounter_ref": " enc_0028 ",
+      "service_type": "PHARMACY",
+      "service_ref": "dsp0028",
+      "status": "POSTED",
+      "amount_ngn": 5000
+    },
+    {
+      "invoice_line_id": "LINE-0084",
+      "invoice_id": "INV-0029",
+      "encounter_ref": "enc0029",
+      "service_type": "PHARMACY",
+      "service_ref": "DSP-0029",
+      "status": "POSTED",
+      "amount_ngn": 12000
+    },
+    {
+      "invoice_line_id": "LINE-0085",
+      "invoice_id": "INV-0030",
+      "encounter_ref": "ENC-0030",
+      "service_type": "PHARMACY",
+      "service_ref": " dsp_0030 ",
+      "status": "POSTED",
+      "amount_ngn": 6000
+    },
+    {
+      "invoice_line_id": "LINE-0086",
+      "invoice_id": "INV-0031",
+      "encounter_ref": " enc_0031 ",
+      "service_type": "PHARMACY",
+      "service_ref": "dsp0031",
+      "status": "POSTED",
+      "amount_ngn": 5000
+    },
+    {
+      "invoice_line_id": "LINE-0087",
+      "invoice_id": "INV-0032",
+      "encounter_ref": "enc0032",
+      "service_type": "PHARMACY",
+      "service_ref": "DSP-0032",
+      "status": "POSTED",
+      "amount_ngn": 12000
+    },
+    {
+      "invoice_line_id": "LINE-0088",
+      "invoice_id": "INV-0033",
+      "encounter_ref": "ENC-0033",
+      "service_type": "PHARMACY",
+      "service_ref": " dsp_0033 ",
+      "status": "POSTED",
+      "amount_ngn": 6000
+    },
+    {
+      "invoice_line_id": "LINE-0089",
+      "invoice_id": "INV-0034",
+      "encounter_ref": " enc_0034 ",
+      "service_type": "PHARMACY",
+      "service_ref": "dsp0034",
+      "status": "POSTED",
+      "amount_ngn": 5000
+    },
+    {
+      "invoice_line_id": "LINE-0090",
+      "invoice_id": "INV-0035",
+      "encounter_ref": "enc0035",
+      "service_type": "PHARMACY",
+      "service_ref": "DSP-0035",
+      "status": "POSTED",
+      "amount_ngn": 12000
+    },
+    {
+      "invoice_line_id": "LINE-0091",
+      "invoice_id": "INV-0036",
+      "encounter_ref": "ENC-0036",
+      "service_type": "PHARMACY",
+      "service_ref": " dsp_0036 ",
+      "status": "POSTED",
+      "amount_ngn": 6000
+    },
+    {
+      "invoice_line_id": "LINE-0092",
+      "invoice_id": "INV-0037",
+      "encounter_ref": " enc_0037 ",
+      "service_type": "PHARMACY",
+      "service_ref": "dsp0037",
+      "status": "POSTED",
+      "amount_ngn": 5000
+    },
+    {
+      "invoice_line_id": "LINE-0093",
+      "invoice_id": "INV-0038",
+      "encounter_ref": "enc0038",
+      "service_type": "PHARMACY",
+      "service_ref": "DSP-0038",
+      "status": "POSTED",
+      "amount_ngn": 12000
+    },
+    {
+      "invoice_line_id": "LINE-0094",
+      "invoice_id": "INV-0039",
+      "encounter_ref": "ENC-0039",
+      "service_type": "PHARMACY",
+      "service_ref": " dsp_0039 ",
+      "status": "POSTED",
+      "amount_ngn": 6000
+    },
+    {
+      "invoice_line_id": "LINE-0095",
+      "invoice_id": "INV-0040",
+      "encounter_ref": " enc_0040 ",
+      "service_type": "PHARMACY",
+      "service_ref": "dsp0040",
+      "status": "POSTED",
+      "amount_ngn": 5000
+    },
+    {
+      "invoice_line_id": "LINE-0096",
+      "invoice_id": "INV-0041",
+      "encounter_ref": "enc0041",
+      "service_type": "PHARMACY",
+      "service_ref": "DSP-0041",
+      "status": "POSTED",
+      "amount_ngn": 12000
+    },
+    {
+      "invoice_line_id": "LINE-0097",
+      "invoice_id": "INV-0042",
+      "encounter_ref": "ENC-0042",
+      "service_type": "PHARMACY",
+      "service_ref": " dsp_0042 ",
+      "status": "POSTED",
+      "amount_ngn": 6000
+    },
+    {
+      "invoice_line_id": "LINE-0098",
+      "invoice_id": "INV-0043",
+      "encounter_ref": " enc_0043 ",
+      "service_type": "PHARMACY",
+      "service_ref": "dsp0043",
+      "status": "POSTED",
+      "amount_ngn": 5000
+    },
+    {
+      "invoice_line_id": "LINE-0099",
+      "invoice_id": "INV-0044",
+      "encounter_ref": "enc0044",
+      "service_type": "PHARMACY",
+      "service_ref": "DSP-0044",
+      "status": "POSTED",
+      "amount_ngn": 12000
+    },
+    {
+      "invoice_line_id": "LINE-0100",
+      "invoice_id": "INV-0065",
+      "encounter_ref": "enc0065",
+      "service_type": "LAB",
+      "service_ref": "LAB-UNMATCHED-DEMO",
+      "status": "POSTED",
+      "amount_ngn": 4500
+    },
+    {
+      "invoice_line_id": "LINE-0001",
+      "invoice_id": "INV-0001",
+      "encounter_ref": " enc_0001 ",
+      "service_type": "LAB",
+      "service_ref": "lab0001",
+      "status": "POSTED",
+      "amount_ngn": 7000
+    }
+  ],
+  "payments": [
+    {
+      "payment_id": "PAY-0001",
+      "invoice_ref": "inv0001",
+      "amount_ngn": 12000,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0002",
+      "invoice_ref": "INV-0003",
+      "amount_ngn": 18500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0003",
+      "invoice_ref": " inv_0005 ",
+      "amount_ngn": 21500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0004",
+      "invoice_ref": "inv0007",
+      "amount_ngn": 12000,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0005",
+      "invoice_ref": "INV-0009",
+      "amount_ngn": 18500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0006",
+      "invoice_ref": " inv_0010 ",
+      "amount_ngn": 12000,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0007",
+      "invoice_ref": "inv0015",
+      "amount_ngn": 2750,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0008",
+      "invoice_ref": "INV-0016",
+      "amount_ngn": 4500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0009",
+      "invoice_ref": " inv_0017 ",
+      "amount_ngn": 21500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0010",
+      "invoice_ref": "inv0018",
+      "amount_ngn": 17500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0011",
+      "invoice_ref": "INV-0019",
+      "amount_ngn": 11000,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0012",
+      "invoice_ref": " inv_0020 ",
+      "amount_ngn": 23000,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0013",
+      "invoice_ref": "inv0021",
+      "amount_ngn": 18500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0014",
+      "invoice_ref": "INV-0022",
+      "amount_ngn": 6000,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0015",
+      "invoice_ref": " inv_0023 ",
+      "amount_ngn": 21500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0016",
+      "invoice_ref": "inv0024",
+      "amount_ngn": 18500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0017",
+      "invoice_ref": "INV-0025",
+      "amount_ngn": 12000,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0018",
+      "invoice_ref": " inv_0026 ",
+      "amount_ngn": 21500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0019",
+      "invoice_ref": "inv0027",
+      "amount_ngn": 18500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0020",
+      "invoice_ref": "INV-0028",
+      "amount_ngn": 12000,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0021",
+      "invoice_ref": " inv_0029 ",
+      "amount_ngn": 10750,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0022",
+      "invoice_ref": "inv0030",
+      "amount_ngn": 18500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0023",
+      "invoice_ref": "INV-0031",
+      "amount_ngn": 12000,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0024",
+      "invoice_ref": " inv_0032 ",
+      "amount_ngn": 21500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0025",
+      "invoice_ref": "inv0033",
+      "amount_ngn": 18500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0026",
+      "invoice_ref": "INV-0034",
+      "amount_ngn": 12000,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0027",
+      "invoice_ref": " inv_0035 ",
+      "amount_ngn": 21500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0028",
+      "invoice_ref": "inv0036",
+      "amount_ngn": 9250,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0029",
+      "invoice_ref": "INV-0037",
+      "amount_ngn": 12000,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0030",
+      "invoice_ref": " inv_0038 ",
+      "amount_ngn": 21500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0031",
+      "invoice_ref": "inv0039",
+      "amount_ngn": 18500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0032",
+      "invoice_ref": "INV-0040",
+      "amount_ngn": 12000,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0033",
+      "invoice_ref": " inv_0041 ",
+      "amount_ngn": 21500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0034",
+      "invoice_ref": "inv0042",
+      "amount_ngn": 18500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0035",
+      "invoice_ref": "INV-0043",
+      "amount_ngn": 6000,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0036",
+      "invoice_ref": " inv_0044 ",
+      "amount_ngn": 21500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0037",
+      "invoice_ref": "inv0045",
+      "amount_ngn": 12500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0038",
+      "invoice_ref": "INV-0046",
+      "amount_ngn": 7000,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0039",
+      "invoice_ref": " inv_0047 ",
+      "amount_ngn": 9500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0040",
+      "invoice_ref": "inv0048",
+      "amount_ngn": 12500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0041",
+      "invoice_ref": "INV-0049",
+      "amount_ngn": 7000,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0042",
+      "invoice_ref": " inv_0050 ",
+      "amount_ngn": 4750,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0043",
+      "invoice_ref": "inv0051",
+      "amount_ngn": 12500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0044",
+      "invoice_ref": "INV-0052",
+      "amount_ngn": 7000,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0045",
+      "invoice_ref": " inv_0053 ",
+      "amount_ngn": 9500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0046",
+      "invoice_ref": "inv0054",
+      "amount_ngn": 12500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0047",
+      "invoice_ref": "INV-0055",
+      "amount_ngn": 7000,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0048",
+      "invoice_ref": " inv_0056 ",
+      "amount_ngn": 9500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0049",
+      "invoice_ref": "inv0057",
+      "amount_ngn": 6250,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0050",
+      "invoice_ref": "INV-0058",
+      "amount_ngn": 7000,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0051",
+      "invoice_ref": " inv_0059 ",
+      "amount_ngn": 9500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0052",
+      "invoice_ref": "inv0060",
+      "amount_ngn": 12500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0053",
+      "invoice_ref": "INV-0061",
+      "amount_ngn": 7000,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0054",
+      "invoice_ref": " inv_0062 ",
+      "amount_ngn": 9500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0055",
+      "invoice_ref": "inv0063",
+      "amount_ngn": 12500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0056",
+      "invoice_ref": "INV-0064",
+      "amount_ngn": 3500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0057",
+      "invoice_ref": " inv_0065 ",
+      "amount_ngn": 14000,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0058",
+      "invoice_ref": "inv0066",
+      "amount_ngn": 12500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0059",
+      "invoice_ref": "INV-0067",
+      "amount_ngn": 7000,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0060",
+      "invoice_ref": " inv_0068 ",
+      "amount_ngn": 9500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0061",
+      "invoice_ref": "inv0069",
+      "amount_ngn": 12500,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0062",
+      "invoice_ref": "INV-0070",
+      "amount_ngn": 7000,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0063",
+      "invoice_ref": " inv_0071 ",
+      "amount_ngn": 4750,
+      "status": "POSTED"
+    },
+    {
+      "payment_id": "PAY-0064",
+      "invoice_ref": "inv0072",
+      "amount_ngn": 12500,
+      "status": "POSTED"
+    }
+  ]
+}
