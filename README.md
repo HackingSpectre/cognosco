@@ -122,13 +122,12 @@ The homepage is static, so `VIDEO_*`, `CONTACT_EMAIL` and `PRIVACY_NOTICE_URL` a
 
 The provisional logo is an eclipse crescent wrapped around a disc carved into a capital E. It sits in `components/brand/logo.tsx` (inline, inheriting text colour), in `app/icon.svg` (the favicon, which adapts to dark mode) and in `public/brand/` (black and white SVGs). To replace it, edit those files.
 
-Fonts: Inter Tight (headings), Inter (body) and IBM Plex Mono (data). They are downloaded at build time and served from the site itself, so pages make no font requests to third parties.
+Fonts: Inter Tight (headings), Inter (body) and IBM Plex Mono (data). The font files are bundled in `app/fonts/` (SIL Open Font License, see `app/fonts/LICENSE.md`), so builds need no network access and pages make no font requests to third parties.
 
 ## Deployment notes
 
 - It runs on any Node host (`npm run build && npm start`) or on Vercel and similar platforms. Set the environment variables there and run `npm run db:migrate` once against the production database.
 - On serverless or multi-instance hosting, the in-memory rate limiter only protects each instance separately. For a hard limit across instances, add one at the edge (for example the platform's firewall or rate-limit rules).
-- The build downloads fonts from Google Fonts, so the build machine needs network access.
 - Security headers are set in `next.config.ts`. A Content-Security-Policy is not configured yet. Add one once the final hosting and video provider are chosen.
 
 ## Limitations

@@ -35,7 +35,7 @@ export function ProblemDemo({ tiles, gapLabel }: { tiles: ProblemTile[]; gapLabe
         <button type="button" className={`btn ${linked ? "btn-soft" : "btn-primary"}`} onClick={() => setLinked((v) => !v)} aria-pressed={linked}>
           {linked ? "Show the disconnected view" : "Connect them with Equinox"}
         </button>
-        <span className="hint">{linked ? "One patient visit. One picture. One gap found." : "Same patient visit. Four systems. Nothing matches."}</span>
+        <span className="hint" aria-live="polite">{linked ? "One picture. One gap found." : "\u00a0"}</span>
       </div>
     </div>
   );

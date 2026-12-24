@@ -32,15 +32,11 @@ export function SiteFooter() {
       </div>
       <div className="container site-footer-notes">
         <p>{SITE.stageDisclosure}</p>
-        <p>
-          The waitlist stores only your name, email, organization, role and partner interest, so we can follow up.
-          {SITE.privacyNoticeUrl ? (
-            <>
-              {" "}
-              <a href={SITE.privacyNoticeUrl}>Privacy notice</a>.
-            </>
-          ) : null}
-        </p>
+        {SITE.privacyNoticeUrl ? (
+          <p>
+            <a href={SITE.privacyNoticeUrl}>Privacy notice</a>
+          </p>
+        ) : null}
         <p>© {new Date().getFullYear()} Equinox</p>
       </div>
     </footer>

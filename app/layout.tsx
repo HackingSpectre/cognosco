@@ -1,12 +1,19 @@
 import type { Metadata, Viewport } from "next";
-import { IBM_Plex_Mono, Inter, Inter_Tight } from "next/font/google";
+import localFont from "next/font/local";
 import { SITE } from "@/lib/site-config";
 import "./globals.css";
 
-// Fonts are downloaded at build time and served from this site; no runtime font requests.
-const heading = Inter_Tight({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-heading", display: "swap" });
-const body = Inter({ subsets: ["latin"], variable: "--font-body", display: "swap" });
-const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-mono", display: "swap" });
+// Fonts are bundled in app/fonts (SIL Open Font License) so builds never depend on a font download.
+const heading = localFont({ src: "./fonts/inter-tight-latin-wght.woff2", weight: "100 900", variable: "--ff-heading", display: "swap" });
+const body = localFont({ src: "./fonts/inter-latin-wght.woff2", weight: "100 900", variable: "--ff-body", display: "swap" });
+const mono = localFont({
+  src: [
+    { path: "./fonts/ibm-plex-mono-latin-400.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/ibm-plex-mono-latin-500.woff2", weight: "500", style: "normal" },
+  ],
+  variable: "--ff-mono",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
